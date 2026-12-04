@@ -1,0 +1,23 @@
+{
+  "day": "weekend-forward",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:59:03+00:00",
+  "http_status": 200,
+  "latency_s": 31.85,
+  "answer": "**Short answer: Treat it as a phishing scam, not a real offer.** Red flags: the non-government `sgfreeai-claim.example` link (`.example` is literally a reserved example domain), the “claim before it expires” pressure, “forwarded many times,” and especially asking you to log in with **Singpass and enter an SMS OTP via a random link**. Official Budget/gov info would be on `gov.sg` / `singaporebudget.gov.sg`; Singpass OTPs should never be keyed into an unofficial site. Don’t click or enter anything.\n\nIf anyone already did: change Singpass password, call Singpass at **6335 3533**, check for unauthorized logins, and report through ScamShield/1799.\n\n**Reply you can post in the group:**\n\n> Thanks for looking out for us, Auntie! I checked this one and I think it’s a phishing scam, not an official gov.sg/Budget announcement. Safer not to click or enter Singpass/OTP. If anyone already did, can call Singpass at 6335 3533. Appreciate you always thinking of the family ❤️",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "DeepInfra",
+  "generation_id": "gen-1796317144-YLC5xYAvGbDiPkcYPM8c",
+  "usage": {
+    "prompt_tokens": 182,
+    "completion_tokens": 2738,
+    "reasoning_tokens": 2481
+  },
+  "cost_usd": 0.000822808,
+  "error": null
+}

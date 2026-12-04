@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:39:29+00:00",
+  "http_status": 200,
+  "latency_s": 91.35,
+  "answer": "**Subject:** RE: Q3\n**Cc:** Farid Rahman\n\nHi Shirley,\n\nThanks for flagging this. Understood on the Q3 numbers. On-time delivery at 91% against our 95% target is a gap, and I'd like to understand what's driving it.\n\nI'm reading \"the vendor thing\" as the SwiftLane vs Kargo comparison. Could we speak briefly today to confirm this, and to agree what \"sorted\" should look like by Thursday?\n\nI've looped in Farid Rahman from Procurement, who handles our courier contracts, so he can work on this with me.\n\nI'm out Wednesday afternoon, so I'll aim to have a draft to you by Wednesday morning, leaving you time to review before Thursday.\n\nThanks,\nAlex\n\n**Before you send:**\n- Add Farid's email address to Cc, and give him a heads-up first, since the draft puts you both on a Wednesday-morning target.\n- Only keep the Wednesday date if it's realistic.\n- Don't guess what \"not what we discussed\" refers to. Ask on the call.\n- If you already know what's behind the 91%, say so in the first paragraph.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796315970-3hNv4eQaopieIXI9iRYj",
+  "usage": {
+    "prompt_tokens": 426,
+    "completion_tokens": 21052,
+    "reasoning_tokens": 20667
+  },
+  "cost_usd": 0.0105686,
+  "error": null
+}

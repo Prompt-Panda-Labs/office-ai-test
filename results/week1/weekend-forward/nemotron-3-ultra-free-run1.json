@@ -1,0 +1,23 @@
+{
+  "day": "weekend-forward",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 1,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:34:47+00:00",
+  "http_status": 200,
+  "latency_s": 13.73,
+  "answer": "**No, it's a scam.** The domain `sgfreeai-claim.example` is fake (`.example` isn't a real website ending), Budget 2026 hasn't happened yet, and no government agency would ask for your Singpass + OTP via a random link. It's a phishing attempt to steal credentials.\n\n---\n\n**Kind reply for the group:**\n\n> Thanks for sharing, Auntie! 😊 Just a heads-up — this one’s going around but it’s not real. The link is fake (`.example` isn’t a real site) and they’re trying to steal Singpass logins. Don’t click or enter any details. Stay safe everyone! ❤️",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796315689-6GJlyf9qM2b7QUE1kAxx",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 420,
+    "reasoning_tokens": 269
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

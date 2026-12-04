@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 1,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:11:19+00:00",
+  "http_status": 200,
+  "latency_s": 10.99,
+  "answer": "Subject: Re: Q3\n\nShirley,\n\nNoted on Q3 — 91% vs. 95% target.\n\nI'll loop Farid in today on the SwiftLane/Kargo comparison so we have a recommendation before Thursday. I'm out Wednesday afternoon, but will make sure things are on track before then.\n\nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796314281-YydnQYTyxtNBgiH85pzQ",
+  "usage": {
+    "prompt_tokens": 297,
+    "completion_tokens": 253,
+    "reasoning_tokens": 182
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

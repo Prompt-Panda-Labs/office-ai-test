@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:15:29+00:00",
+  "http_status": 200,
+  "latency_s": 33.58,
+  "answer": "To: Shirley Goh  \nCc: Farid Rahman  \nSubject: Re: Q3\n\nHi Shirley,\n\nQ3 on-time delivery was 91% against the 95% target. I’ll review the drivers behind the gap and loop Farid in this morning. By “vendor thing,” do you mean the planned SwiftLane–Kargo comparison? I’ll confirm the scope and agree next steps with him before Thursday. I’m out Wednesday afternoon, so I’ll coordinate with him beforehand.\n\nBest,  \nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796314530-we6OG6dvSx9ajeiCHFG0",
+  "usage": {
+    "prompt_tokens": 263,
+    "completion_tokens": 5188,
+    "reasoning_tokens": 5078
+  },
+  "cost_usd": 0.0026203,
+  "error": null
+}

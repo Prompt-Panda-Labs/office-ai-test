@@ -1,0 +1,23 @@
+{
+  "day": "thu-report",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:26:25+00:00",
+  "http_status": 200,
+  "latency_s": 130.19,
+  "answer": null,
+  "finish_reason": "length",
+  "truncated": true,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796315186-S4sI1nAB3Bfn4tv9F0a0",
+  "usage": {
+    "prompt_tokens": 1905,
+    "completion_tokens": 32000,
+    "reasoning_tokens": 32000
+  },
+  "cost_usd": 0.0161905,
+  "error": "empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"
+}

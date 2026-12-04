@@ -1,0 +1,80 @@
+{
+  "_about": "Who sits the probation week. Model IDs are pinned to OpenRouter's list; check them with: python tools/run_week.py --check-models. effort is OpenRouter's reasoning.effort (null = the model's own default). Optional candidates run only with --include-optional, and only on their listed days.",
+  "runs_per_day": 3,
+  "candidates": [
+    {
+      "id": "nemotron-3-ultra-free",
+      "name": "Nemotron 3 Ultra",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "role": "volunteer"
+    },
+    {
+      "id": "gemma-4-31b-free",
+      "name": "Gemma 4 31B",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "role": "volunteer"
+    },
+    {
+      "id": "deepseek-v4.1-flash-max",
+      "name": "DeepSeek V4.1 Flash",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "role": "cheap hire",
+      "max_tokens": 32000
+    },
+    {
+      "id": "glm-5.3-flash-max",
+      "name": "GLM-5.3-Flash",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "role": "cheap hire",
+      "max_tokens": 32000
+    },
+    {
+      "id": "haiku-5.5-max",
+      "name": "Claude Haiku 5.5",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "role": "cheap hire",
+      "max_tokens": 32000
+    },
+    {
+      "id": "gpt-6-luna-max",
+      "name": "GPT-6 Luna",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "role": "cheap hire",
+      "max_tokens": 32000
+    },
+    {
+      "id": "haiku-5.5-low",
+      "name": "Claude Haiku 5.5 (low effort)",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "role": "overtime demo",
+      "optional": true,
+      "days": ["wed-claims", "thu-report"]
+    },
+    {
+      "id": "opus-5.5-low",
+      "name": "Claude Opus 5.5 (low effort)",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "low",
+      "role": "senior hire, overtime demo",
+      "optional": true,
+      "days": ["thu-report"]
+    },
+    {
+      "id": "opus-5.5-max",
+      "name": "Claude Opus 5.5 (max effort)",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "max",
+      "role": "senior hire, overtime demo",
+      "optional": true,
+      "days": ["thu-report"],
+      "max_tokens": 32000
+    }
+  ]
+}

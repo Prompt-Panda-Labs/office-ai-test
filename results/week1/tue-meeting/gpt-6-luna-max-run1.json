@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:19:58+00:00",
+  "http_status": 200,
+  "latency_s": 19.65,
+  "answer": "**Your action items**\n- Send Mei Ling the list of September deliveries over 3 days late — **Wed, Nov 25, by noon**.\n- Send Shirley the one-page SwiftLane–Kargo comparison — **Thu, Nov 26, by noon**.\n- Schedule a 30-minute Kargo call with Farid for **Nov 30–Dec 4** (before Dec 5); mornings work best for Farid.\n- Draft the December cut-off notice and send it to Mei Ling — **Fri, Nov 27**.\n- Enter your Johor trip claims in ringgit — **by Dec 10** (Finance converts).\n\n**Courier:** The tentative plan is to switch from SwiftLane to Kargo on Jan 1 if the comparison looks acceptable. **Not final**—Shirley will decide Thursday after reviewing it.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796314799-5IUzSo777rhDMvZrVU54",
+  "usage": {
+    "prompt_tokens": 1777,
+    "completion_tokens": 2767,
+    "reasoning_tokens": 2588
+  },
+  "cost_usd": 0.00160555,
+  "error": null
+}

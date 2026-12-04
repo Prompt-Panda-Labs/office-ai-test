@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 2,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:53:26+00:00",
+  "http_status": 200,
+  "latency_s": 54.4,
+  "answer": "1. **16 days** – Section 3.1. On 1 January 2027 you will have completed 3 years of service (joined 1 March 2023), which falls in the “2 to 3” completed years band.\n\n2. **You can carry 5 days into 2027; they must be used by 31 March 2027. The remaining 2 days will lapse on 31 December 2026.** – Section 3.2.\n\n3. **No.** During peak season (1 November – 31 January), Operations staff must be on site every Monday. 30 November 2026 is a Monday within peak season. – Section 4.2.\n\n4. **You can claim S$10 for 19 November 2026 only.** The 15 September 2026 claim is past the 60‑day deadline (today is 27 November, 73 days later). The 19 November claim is within 60 days. – Section 5.2.\n\n5. **The handbook does not specify a budget per person for the year‑end dinner.** Section 6.1 only states that HR announces the date, venue and arrangements; Section 6.2 gives a team‑bonding budget (S$30 per person per year), but that is separate.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796316807-doGSpc6VovnY52iphL3n",
+  "usage": {
+    "prompt_tokens": 1025,
+    "completion_tokens": 1636,
+    "reasoning_tokens": 1330
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

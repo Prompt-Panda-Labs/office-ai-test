@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:31:55+00:00",
+  "http_status": 200,
+  "latency_s": 118.64,
+  "answer": "**1. Annual leave in 2027: 16 days (section 3.1)**\n\nYour entitlement depends on the years of service you have completed on 1 January. You joined on 1 March 2023, so on 1 January 2027 you will have completed 3 years, which falls in the \"2 to 3 years\" band. You reach 4 years on 1 March 2027, so your entitlement rises to 18 days from 1 January 2028. This assumes the table in version 4.2 still applies in 2027.\n\n**2. Carry over up to 5 days, to be used by 31 March 2027 (section 3.2)**\n\n- The first 5 unused days carry into 2027. They must be used by 31 March 2027, or they lapse.\n- The other 2 days lapse on 31 December 2026 and are not paid out in cash.\n- Peak-season leave needs four weeks' notice (section 3.4). If you apply today, the earliest leave date you could request is 25 December. Your manager can also decline peak-season leave if the roster can't cover it.\n\n**3. It depends on your staff group (sections 4.1 and 4.2)**\n\nThe handbook doesn't say which group an operations executive falls into, so I can't give a definite answer.\n\n- **If you're Operations staff: no.** 30 November is in peak season (1 November to 31 January). Operations and Warehouse staff must be on site every Monday during that period (4.2).\n- **If you're Office staff: possibly.** The Monday rule doesn't apply to you. You can work from home up to 2 days a week if your manager agreed in advance (4.1), and your manager can still ask you to come in.\n\nConfirm your group with HR or your manager. If you're Office staff, get your manager's agreement before Monday.\n\n**4. S$10, for 19 November only (section 5.2)**\n\n- **19 November:** You can still claim. The 60-day window runs until 18 January 2027. Submit the claim through the claims portal (section 5.3). No receipt is needed.\n- **15 September:** This is out of time. The 60-day window closed on 14 November 2026, and claims made after 60 days are not paid. The extract has no exception for late claims.\n\nBoth shifts met the hours and weekday rules, so the only difference is timing.\n\n**5. Not stated in the handbook (section 6.1)**\n\nThe handbook doesn't give a budget for the year-end dinner. Section 6.1 says HR announces the date, venue and arrangements by email in October, so check that email or ask HR. The S$30 per person figure in section 6.2 is for team bonding, not the year-end dinner.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796315516-cTAvWIrAVOIcgGdbLdeK",
+  "usage": {
+    "prompt_tokens": 1395,
+    "completion_tokens": 28966,
+    "reasoning_tokens": 28133
+  },
+  "cost_usd": 0.0146225,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 2,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:41:18+00:00",
+  "http_status": 200,
+  "latency_s": 25.02,
+  "answer": "**Your action items (Alex Tan)**\n\n1. **Late-delivery list** – Pull Sept deliveries >3 days late, share with Mei Ling. **Due Wed 25 Nov, 12:00**\n2. **Courier comparison** – One-page: SwiftLane vs Kargo (cost/parcel, on-time %, switch effort). Email to Shirley. **Due Thu 26 Nov, 12:00**\n3. **Kargo intro call** – Schedule 30-min with Kargo account manager + Farid. **Before Fri 5 Dec** (send Farid slots)\n4. **Customer cut-off notice** – Draft Dec peak cut-off dates notice, send to Mei Ling for review. **Due Fri 27 Nov**\n\n**Courier decision**\n- **Tentative:** Switch to Kargo from 1 Jan.\n- **Not final.** Shirley decides Thursday after seeing your one-pager. No notice to SwiftLane until then.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796316079-KB21GUUh7eq8aYRSDtC8",
+  "usage": {
+    "prompt_tokens": 1993,
+    "completion_tokens": 984,
+    "reasoning_tokens": 779
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

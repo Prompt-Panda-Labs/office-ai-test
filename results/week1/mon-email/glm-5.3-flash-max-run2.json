@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "glm-5.3-flash-max",
+  "model": "z-ai/glm-5.3-flash",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:37:52+00:00",
+  "http_status": 200,
+  "latency_s": 97.16,
+  "answer": "Subject: Re: Q3\n\nHi Shirley,\n\nThanks for flagging.\n\nQ3 — we finished at 91% on-time against the 95% target, four points short. I'm pulling together a short summary of what drove the gap and will send it to you by Wednesday.\n\nVendor piece — I'm assuming this is the SwiftLane vs Kargo comparison; if it's something else, just let me know. I'll loop in Farid Rahman from Procurement today — he handles the courier contracts.\n\nTiming — I'm out Wednesday afternoon for a dental appointment, but I'm free today and Wednesday morning. Would 30 minutes with you, me and Farid work this afternoon or Wednesday morning? If neither suits, I'll meet Farid first and send you an update before Thursday.\n\nHappy to walk you through both when we speak.\n\nBest,\nAlex\n\n---\n\nHappy to draft the short follow-up note to Farid as well, if you want it ready to go.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Pareto Inference",
+  "generation_id": "gen-1796315873-oajqo2IiWdAJHW2l9VR6",
+  "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 8625,
+    "reasoning_tokens": 8426
+  },
+  "cost_usd": 0.00108855,
+  "error": null
+}

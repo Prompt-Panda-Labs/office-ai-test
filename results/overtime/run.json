@@ -1,0 +1,91 @@
+{
+  "run_id": "overtime",
+  "started_utc": "2026-12-03T17:24:18+00:00",
+  "max_tokens": 16000,
+  "calls": [
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-low",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "low",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-max",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-low",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "low",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-max",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-low",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "low",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-low",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "low",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "opus-5.5-max",
+      "model": "anthropic/claude-opus-5.5",
+      "effort": "max",
+      "run": 3
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "glm-5.3-flash-max",
+  "model": "z-ai/glm-5.3-flash",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:05:22+00:00",
+  "http_status": 200,
+  "latency_s": 3.05,
+  "answer": "## Your action items\n\n1. **September late-delivery list** — pull all September deliveries that were 3+ days late, share with Mei Ling. Due **tomorrow (Wed 25 Nov) by 12:00 noon** (you're out in the afternoon). Note: skip the ticket numbers — Mei Ling will match those herself.\n\n2. **Courier comparison** — one page (not a deck): SwiftLane vs Kargo on cost per parcel, on-time rate, and switching effort. In Shirley's inbox by **Thursday 27 Nov, 12:00 noon**. Dependent on Farid's data, which he sends Thursday morning.\n\n3. **Kargo intro call** — set up a 30-minute call with Kargo's account manager, with Farid included (he prefers mornings). Sometime next week, **before 5 December**. You're sending Farid slots.\n\n4. **December cut-off customer notice** — draft it and send to Mei Ling for review by **Friday 27 November**.\n\nNot yours anymore: the stocktake roster (reassigned to Raj, due Monday).\n\n## Courier decision\n\n**Move to Kargo from 1 January** — but it is **not final yet**. It's conditional: Shirley makes the final call **this Thursday** after reading your comparison page, and only if the page doesn't show anything bad. Until then, tell SwiftLane nothing.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Cohere",
+  "generation_id": "gen-1796317524-G5n1CqEx7YlGafqyiftT",
+  "usage": {
+    "prompt_tokens": 1821,
+    "completion_tokens": 509,
+    "reasoning_tokens": 215
+  },
+  "cost_usd": 0.000238375,
+  "error": null
+}

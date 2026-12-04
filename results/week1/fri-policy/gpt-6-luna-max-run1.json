@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:33:54+00:00",
+  "http_status": 200,
+  "latency_s": 53.8,
+  "answer": "1. **16 days.** By 1 January 2027, you will have completed three years of service, which falls in the 2–3 years band. **(Section 3.1)**\n\n2. You can carry **up to 5 days** into 2027 and must use them by **31 March 2027**. If the other 2 days remain unused, they lapse on 31 December 2026. **(Section 3.2)**\n\n3. **No, if your role is classified as Operations staff.** 30 November is a Monday during peak season, when Operations and Warehouse staff must be on site every Monday. The handbook doesn’t define whether the title “operations executive” falls into that staff category; if it’s unclear, ask HR. **(Sections 4.1–4.2)**\n\n4. **The 19 November allowance is still potentially claimable: S$10.** The 15 September claim is outside the 60-day window as of 27 November. The 19 November claim is still within the window, provided that date was not a public holiday; the extract doesn’t list public holidays. Submit through the claims portal. **(Sections 5.2–5.3)**\n\n5. **The dinner budget isn’t stated in the extract.** The **S$30 per person** limit is for team-bonding activities, not the year-end dinner. **(Sections 6.1–6.2)**",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796315635-2q8Nmhj2G1GLwBhpeWrZ",
+  "usage": {
+    "prompt_tokens": 963,
+    "completion_tokens": 7694,
+    "reasoning_tokens": 7378
+  },
+  "cost_usd": 0.0039433,
+  "error": null
+}

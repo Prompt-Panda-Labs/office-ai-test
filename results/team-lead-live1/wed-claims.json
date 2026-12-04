@@ -1,0 +1,25 @@
+{
+  "day": "wed-claims",
+  "rule": "It has people's private details, so it stays with the hire that doesn't train on your work.",
+  "hires_tried": [
+    {
+      "hire": "no-training hire",
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "answer": "## November 2026 Operations accrual: **SGD 607.55**\n\nThis includes only Operations claims dated in November with status **Approved**, counting each receipt number once. The MYR claims were converted at **SGD 0.29 per MYR**; no GST adjustment was made.\n\n| Claim left out | Reason |\n|---|---|\n| C-1107 | Duplicate receipt **R-55019**; counted C-1102 instead. |\n| C-1108 | Pending, not Approved. |\n| C-1109 | Rejected, not Approved. |\n| C-1110 | Dated October 2026, outside the claim period. |\n| C-1116 | Duplicate receipt **R-55047**; counted C-1106 instead. |\n| C-1117 | Customer Service, not Operations. |\n| C-1118 | Procurement, not Operations. |\n| C-1119 | Finance, not Operations. |\n| C-1120 | Customer Service, not Operations; also Pending. |\n| C-1121 | Dated October 2026, outside the claim period. |",
+      "usage": {
+        "prompt_tokens": 1028,
+        "completion_tokens": 1041,
+        "reasoning_tokens": 791
+      },
+      "cost_usd": 0.0006232999999999999,
+      "error": null,
+      "started_utc": "2026-12-03T17:00:19+00:00",
+      "latency_s": 9.7,
+      "cost_note": "estimated from the listed price"
+    }
+  ],
+  "answer": "## November 2026 Operations accrual: **SGD 607.55**\n\nThis includes only Operations claims dated in November with status **Approved**, counting each receipt number once. The MYR claims were converted at **SGD 0.29 per MYR**; no GST adjustment was made.\n\n| Claim left out | Reason |\n|---|---|\n| C-1107 | Duplicate receipt **R-55019**; counted C-1102 instead. |\n| C-1108 | Pending, not Approved. |\n| C-1109 | Rejected, not Approved. |\n| C-1110 | Dated October 2026, outside the claim period. |\n| C-1116 | Duplicate receipt **R-55047**; counted C-1106 instead. |\n| C-1117 | Customer Service, not Operations. |\n| C-1118 | Procurement, not Operations. |\n| C-1119 | Finance, not Operations. |\n| C-1120 | Customer Service, not Operations; also Pending. |\n| C-1121 | Dated October 2026, outside the claim period. |",
+  "hire": "no-training hire",
+  "cost_usd": 0.0006232999999999999
+}

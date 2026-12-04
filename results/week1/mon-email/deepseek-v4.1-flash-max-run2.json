@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:37:46+00:00",
+  "http_status": 200,
+  "latency_s": 6.04,
+  "answer": "**Subject: Re: Q3**\n\nShirley,\n\nUnderstood. I’ll pick this up first thing and loop Farid in this morning.\n\nTo confirm, I’ll take “the vendor thing” to mean the SwiftLane/Kargo courier comparison. I’ll review it against the Q3 position and aim to have something with you before Thursday. If you meant a different vendor item, please let me know.\n\nI’m out Wednesday afternoon for a dental appointment, so I’ll make sure anything outstanding is handed over before then.\n\nBest,\nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Morph",
+  "generation_id": "gen-1796315867-AwxxRC7R9psZlAjqmi3r",
+  "usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 1085,
+    "reasoning_tokens": 968
+  },
+  "cost_usd": 0.0005819,
+  "error": null
+}

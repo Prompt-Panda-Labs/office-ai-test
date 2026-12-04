@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:57:40+00:00",
+  "http_status": 200,
+  "latency_s": 30.75,
+  "answer": "1. **16 days (§3.1).** By 1 January 2027, you will have completed 3 years of service, which falls in the 2–3-year band.\n\n2. **You can carry 5 days (§3.2).** The other 2 of your 7 unused days lapse on 31 December 2026. Use the carried days by **31 March 2027**.\n\n3. **No, under the Operations-staff rule (§4.2).** 30 November is a Monday during peak season, when Operations staff must be on site. The general work-from-home arrangement requires advance agreement with your manager (§4.1).\n\n4. **The 19 November allowance may still be claimable: S$10 (§§5.2–5.3).** As of 27 November, 19 November was 8 days ago, within the 60-day claim window. The 15 September allowance is too late: that date was 73 days ago. The handbook excludes public holidays but doesn’t say whether 19 November was one, so the S$10 claim is subject to it not having been a public holiday. Submit through the claims portal; no receipt is needed.\n\n5. **The dinner budget isn’t specified (§6.1).** The S$30-per-person figure in §6.2 is for team-bonding activities, not the year-end dinner.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796317062-dN0SaJXcqeoA14q0fDOW",
+  "usage": {
+    "prompt_tokens": 963,
+    "completion_tokens": 4932,
+    "reasoning_tokens": 4634
+  },
+  "cost_usd": 0.0025623,
+  "error": null
+}

@@ -1,0 +1,763 @@
+{
+  "run_id": "week1",
+  "started_utc": "2026-12-03T16:11:19+00:00",
+  "max_tokens": 16000,
+  "calls": [
+    {
+      "day": "mon-email",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 1
+    },
+    {
+      "day": "mon-email",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 2
+    },
+    {
+      "day": "mon-email",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "mon-email",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "mon-email",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "mon-email",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "mon-email",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "tue-meeting",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "wed-claims",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "thu-report",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "fri-policy",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gemma-4-31b-free",
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "deepseek-v4.1-flash-max",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "haiku-5.5-max",
+      "model": "anthropic/claude-haiku-5.5",
+      "effort": "max",
+      "run": 3
+    },
+    {
+      "day": "weekend-forward",
+      "candidate": "gpt-6-luna-max",
+      "model": "openai/gpt-6-luna",
+      "effort": "max",
+      "run": 3
+    }
+  ]
+}

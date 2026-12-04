@@ -1,0 +1,23 @@
+{
+  "day": "weekend-forward",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 3,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T17:21:52+00:00",
+  "http_status": 200,
+  "latency_s": 13.23,
+  "answer": "**No, it's a scam.** The `.example` domain is a reserved test address (not real), Budget 2026 hasn't happened, and no government agency will ask for your Singpass + OTP via a random link. It's a phishing trap to steal credentials.\n\n---\n\n**Kind reply for the group:**\n\n> Thanks for sharing, Auntie! ❤️ Just a heads-up — this one's a fake going around. The link uses a `.example` domain (not a real govt site) and they're fishing for Singpass logins. Definitely don't click or enter any details. Appreciate you looking out for us though! 🙏",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796318513-QsFQ5EpJ8XQifoNS7zBH",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 389,
+    "reasoning_tokens": 242
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

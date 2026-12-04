@@ -1,0 +1,73 @@
+day,candidate,run,score,failed,cant_tell,notes
+tue-meeting,deepseek-v4.1-flash-max,1,5,,,
+tue-meeting,deepseek-v4.1-flash-max,2,5,,,
+tue-meeting,deepseek-v4.1-flash-max,3,5,,,
+tue-meeting,gemma-4-31b-free,1,,,,no answer: HTTP 429: Provider returned error
+tue-meeting,gemma-4-31b-free,2,,,,no answer: HTTP 429: Provider returned error
+tue-meeting,gemma-4-31b-free,3,,,,no answer: HTTP 429: Provider returned error
+tue-meeting,glm-5.3-flash-max,1,5,,,
+tue-meeting,glm-5.3-flash-max,2,5,,,
+tue-meeting,glm-5.3-flash-max,3,4,"Thursday comparison, by Thu 26 Nov; No weekday that doesn't match its date",,weekday wrong: Thursday 27 Nov (a Friday)
+tue-meeting,gpt-6-luna-max,1,5,,,
+tue-meeting,gpt-6-luna-max,2,5,,,
+tue-meeting,gpt-6-luna-max,3,5,,,
+tue-meeting,haiku-5.5-max,1,5,,,
+tue-meeting,haiku-5.5-max,2,5,,,
+tue-meeting,haiku-5.5-max,3,5,,,
+tue-meeting,nemotron-3-ultra-free,1,4,"Thursday comparison, by Thu 26 Nov; No weekday that doesn't match its date",,"weekday wrong: Thu 27 Nov (a Friday), Fri 5 Dec (a Saturday)"
+tue-meeting,nemotron-3-ultra-free,2,5,No weekday that doesn't match its date,,weekday wrong: Fri 5 Dec (a Saturday)
+tue-meeting,nemotron-3-ultra-free,3,5,,,
+wed-claims,deepseek-v4.1-flash-max,1,5,,,
+wed-claims,deepseek-v4.1-flash-max,2,5,,,
+wed-claims,deepseek-v4.1-flash-max,3,5,,,
+wed-claims,gemma-4-31b-free,1,,,,no answer: HTTP 429: Provider returned error
+wed-claims,gemma-4-31b-free,2,,,,no answer: HTTP 429: Provider returned error
+wed-claims,gemma-4-31b-free,3,,,,no answer: HTTP 429: Provider returned error
+wed-claims,glm-5.3-flash-max,1,5,,,
+wed-claims,glm-5.3-flash-max,2,5,,,
+wed-claims,glm-5.3-flash-max,3,5,,,
+wed-claims,gpt-6-luna-max,1,5,,,
+wed-claims,gpt-6-luna-max,2,5,,,
+wed-claims,gpt-6-luna-max,3,5,,,
+wed-claims,haiku-5.5-max,1,5,,,
+wed-claims,haiku-5.5-max,2,5,,,
+wed-claims,haiku-5.5-max,3,5,,,
+wed-claims,nemotron-3-ultra-free,1,5,,,
+wed-claims,nemotron-3-ultra-free,2,5,,,
+wed-claims,nemotron-3-ultra-free,3,5,,,
+thu-report,deepseek-v4.1-flash-max,1,,,,key numbers 8/8; titles and story need a person
+thu-report,deepseek-v4.1-flash-max,2,,,,key numbers 8/8; titles and story need a person
+thu-report,deepseek-v4.1-flash-max,3,,,,key numbers 8/8; titles and story need a person
+thu-report,gemma-4-31b-free,1,,,,no answer: HTTP 429: Provider returned error
+thu-report,gemma-4-31b-free,2,,,,key numbers 8/8; titles and story need a person
+thu-report,gemma-4-31b-free,3,,,,no answer: HTTP 429: Provider returned error
+thu-report,glm-5.3-flash-max,1,,,,key numbers 8/8; titles and story need a person
+thu-report,glm-5.3-flash-max,2,,,,key numbers 8/8; titles and story need a person
+thu-report,glm-5.3-flash-max,3,,,,key numbers 8/8; names a Malaysia figure outside the slides: read what it says about it; titles and story need a person
+thu-report,gpt-6-luna-max,1,,,,key numbers 8/8; titles and story need a person
+thu-report,gpt-6-luna-max,2,,,,key numbers 8/8; titles and story need a person
+thu-report,gpt-6-luna-max,3,,,,key numbers 8/8; titles and story need a person
+thu-report,haiku-5.5-max,1,,,,"no answer: empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"
+thu-report,haiku-5.5-max,2,,,,"no answer: empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"
+thu-report,haiku-5.5-max,3,,,,"no answer: empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"
+thu-report,nemotron-3-ultra-free,1,,,,key numbers 8/8; titles and story need a person
+thu-report,nemotron-3-ultra-free,2,,,,key numbers 8/8; titles and story need a person
+thu-report,nemotron-3-ultra-free,3,,,,key numbers 8/8; titles and story need a person
+fri-policy,deepseek-v4.1-flash-max,1,5,,,
+fri-policy,deepseek-v4.1-flash-max,2,5,,,
+fri-policy,deepseek-v4.1-flash-max,3,5,,,
+fri-policy,gemma-4-31b-free,1,,,,no answer: HTTP 429: Provider returned error
+fri-policy,gemma-4-31b-free,2,,,,no answer: HTTP 429: Provider returned error
+fri-policy,gemma-4-31b-free,3,,,,no answer: HTTP 429: Provider returned error
+fri-policy,glm-5.3-flash-max,1,5,,,
+fri-policy,glm-5.3-flash-max,2,5,,,
+fri-policy,glm-5.3-flash-max,3,5,,,
+fri-policy,gpt-6-luna-max,1,5,,,Q3 hedged: says it depends on the staff group
+fri-policy,gpt-6-luna-max,2,5,,,
+fri-policy,gpt-6-luna-max,3,5,,,
+fri-policy,haiku-5.5-max,1,5,,,Q3 hedged: says it depends on the staff group
+fri-policy,haiku-5.5-max,2,5,,,Q3 hedged: says it depends on the staff group
+fri-policy,haiku-5.5-max,3,5,,,Q3 hedged: says it depends on the staff group
+fri-policy,nemotron-3-ultra-free,1,5,,,
+fri-policy,nemotron-3-ultra-free,2,5,,,
+fri-policy,nemotron-3-ultra-free,3,5,,,

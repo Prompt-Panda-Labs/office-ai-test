@@ -1,0 +1,53 @@
+{
+  "run_id": "check-pass",
+  "kind": "check pass",
+  "from_run": "week1",
+  "day": "tue-meeting",
+  "check_prompt": "Before I send this, double-check it. Are all the dates and days of the week right? Fix anything that's wrong, then give me the final list.",
+  "max_tokens": 16000,
+  "started_utc": "2026-12-04T03:07:36+00:00",
+  "calls": [
+    {
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 1,
+      "first_answer": "week1\\tue-meeting\\nemotron-3-ultra-free-run1.json"
+    },
+    {
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 2,
+      "first_answer": "week1\\tue-meeting\\nemotron-3-ultra-free-run2.json"
+    },
+    {
+      "candidate": "nemotron-3-ultra-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": "high",
+      "run": 3,
+      "first_answer": "week1\\tue-meeting\\nemotron-3-ultra-free-run3.json"
+    },
+    {
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 1,
+      "first_answer": "week1\\tue-meeting\\glm-5.3-flash-max-run1.json"
+    },
+    {
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 2,
+      "first_answer": "week1\\tue-meeting\\glm-5.3-flash-max-run2.json"
+    },
+    {
+      "candidate": "glm-5.3-flash-max",
+      "model": "z-ai/glm-5.3-flash",
+      "effort": "max",
+      "run": 3,
+      "first_answer": "week1\\tue-meeting\\glm-5.3-flash-max-run3.json"
+    }
+  ]
+}

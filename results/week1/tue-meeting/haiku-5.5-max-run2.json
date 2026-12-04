@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:43:06+00:00",
+  "http_status": 200,
+  "latency_s": 60.16,
+  "answer": "**1. Your action items**\n\n- **Wed 25 Nov, noon:** Send Mei Ling the September deliveries that were more than 3 days late. No ticket numbers needed, she'll match them.\n- **Thu 26 Nov, noon:** One-page SwiftLane vs Kargo comparison to Shirley covering cost per parcel, on-time rate, and what it takes to switch. Not a deck. Needs Farid's Kargo data (incl. Singapore on-time numbers) by Thu morning.\n- **Before 5 Dec (next week):** Set up a 30-min call with Kargo's account manager, with Farid on it. Send Farid some slots; he prefers mornings.\n- **Fri 27 Nov:** Draft the December cut-off customer notice and send it to Mei Ling for review.\n- **Not formally assigned, but yours:** Johor trip claims, in ringgit (finance converts). November claims close 10 Dec.\n\n**2. Courier: not final**\n\nThe plan is to move from SwiftLane to Kargo from 1 January, unless your comparison shows something bad. Shirley makes the final call Thursday after seeing your page. Until then, don't tell SwiftLane anything.\n\nTiming: Raj says the warehouse needs at least 4 weeks' notice to switch, so 1 Jan only works if they get notice by about 4 Dec.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796316187-HY3yzSZQY7FiCPSFkzmw",
+  "usage": {
+    "prompt_tokens": 2739,
+    "completion_tokens": 15047,
+    "reasoning_tokens": 14592
+  },
+  "cost_usd": 0.0077974,
+  "error": null
+}

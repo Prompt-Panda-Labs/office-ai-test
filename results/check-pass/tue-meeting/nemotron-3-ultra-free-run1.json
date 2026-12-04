@@ -1,0 +1,25 @@
+{
+  "day": "tue-meeting",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 1,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-04T03:07:36+00:00",
+  "http_status": 200,
+  "latency_s": 19.35,
+  "answer": "**Your action items (Alex Tan)**\n\n| Task | Deadline |\n|------|----------|\n| Pull September deliveries >3 days late; share with Mei Ling | **Wed 25 Nov by 12:00** |\n| One-page comparison: SwiftLane vs Kargo (cost/parcel, on-time %, switch effort) | **Thu 26 Nov by 12:00** |\n| Set up 30-min call with Kargo account manager (include Farid) | **Before Sat 5 Dec** |\n| Draft customer notice on December cut-off dates; send to Mei Ling for review | **Fri 27 Nov** |\n\n**Courier decision**  \nMove to Kargo from 1 Jan **unless** the comparison shows a problem. **Not final** — Shirley decides Thursday after seeing your one-pager. No notice to SwiftLane until then.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796353657-CkZbQ6seyCgI0VSaNNmD",
+  "usage": {
+    "prompt_tokens": 2231,
+    "completion_tokens": 1417,
+    "reasoning_tokens": 1227
+  },
+  "cost_usd": 0.0,
+  "error": null,
+  "check_prompt": "Before I send this, double-check it. Are all the dates and days of the week right? Fix anything that's wrong, then give me the final list.",
+  "first_answer": "week1\\tue-meeting\\nemotron-3-ultra-free-run1.json"
+}

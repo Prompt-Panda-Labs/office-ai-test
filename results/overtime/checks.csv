@@ -1,0 +1,13 @@
+day,candidate,run,score,failed,cant_tell,notes
+wed-claims,haiku-5.5-low,1,5,,,
+wed-claims,haiku-5.5-low,2,5,,,
+wed-claims,haiku-5.5-low,3,5,,,
+thu-report,haiku-5.5-low,1,,,,key numbers 8/8; titles and story need a person
+thu-report,haiku-5.5-low,2,,,,key numbers 8/8; titles and story need a person
+thu-report,haiku-5.5-low,3,,,,key numbers 8/8; titles and story need a person
+thu-report,opus-5.5-low,1,,,,key numbers 8/8; titles and story need a person
+thu-report,opus-5.5-low,2,,,,key numbers 8/8; titles and story need a person
+thu-report,opus-5.5-low,3,,,,key numbers 8/8; titles and story need a person
+thu-report,opus-5.5-max,1,,,,"no answer: empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"
+thu-report,opus-5.5-max,2,,,,key numbers 8/8; titles and story need a person
+thu-report,opus-5.5-max,3,,,,"no answer: empty answer (finish_reason=length); if it says 'length', the thinking used up max_tokens"

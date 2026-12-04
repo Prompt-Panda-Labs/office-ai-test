@@ -1,0 +1,23 @@
+{
+  "day": "wed-claims",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 2,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:44:28+00:00",
+  "http_status": 200,
+  "latency_s": 69.08,
+  "answer": "**Total reimbursement (Operations, Nov 2026, Approved, unique receipts): SGD 607.55**\n\n---\n\n### Claims included (12 unique receipts)\n\n| Claim ID | Staff | Date | Receipt | Currency | Amount (orig) | Amount (SGD) |\n|----------|-------|------|---------|----------|---------------|--------------|\n| C-1101 | Alex Tan | 2026-11-03 | R-55012 | SGD | 18.40 | 18.40 |\n| C-1102 | Raj Kumar | 2026-11-04 | R-55019 | SGD | 10.00 | 10.00 |\n| C-1103 | Priya Nair | 2026-11-06 | R-55031 | SGD | 46.85 | 46.85 |\n| C-1104 | Alex Tan | 2026-11-07 | R-JB0042 | MYR | 120.00 | 34.80 |\n| C-1105 | Alex Tan | 2026-11-07 | R-JB0043 | MYR | 58.60 | 16.99 |\n| C-1106 | Kelvin Ong | 2026-11-10 | R-55047 | SGD | 27.60 | 27.60 |\n| C-1111 | Siti Aminah | 2026-11-17 | R-55088 | SGD | 63.20 | 63.20 |\n| C-1112 | Raj Kumar | 2026-11-18 | R-55091 | SGD | 8.56 | 8.56 |\n| C-1113 | Alex Tan | 2026-11-20 | R-55104 | SGD | 10.00 | 10.00 |\n| C-1114 | Siti Aminah | 2026-11-21 | R-55110 | SGD | 31.25 | 31.25 |\n| C-1115 | Priya Nair | 2026-11-24 | R-55122 | SGD | 89.90 | 89.90 |\n| C-1122 | Siti Aminah | 2026-11-24 | R-55133 | SGD | 250.00 | 250.00 |\n\n**Subtotal SGD:** 555.76  \n**MYR converted (×0.29):** 51.79  \n**Total:** **607.55**\n\n---\n\n### Claims excluded (10) with reasons\n\n| Claim ID | Reason |\n|----------|--------|\n| C-1107 | Duplicate receipt **R-55019** (first seen in C-1102) |\n| C-1108 | Status **Pending** (not Approved) |\n| C-1109 | Status **Rejected** (not Approved) |\n| C-1110 | Date **2026-10-29** (not November 2026) |\n| C-1116 | Duplicate receipt **R-55047** (first seen in C-1106) |\n| C-1117 | Team **Customer Service** (not Operations) |\n| C-1118 | Team **Procurement** (not Operations) |\n| C-1119 | Team **Finance** (not Operations) |\n| C-1120 | Team **Customer Service** (not Operations); also status Pending |\n| C-1121 | Date **2026-10-30** (not November 2026) |",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796316269-Huxn0HjO48rCWOi00fEV",
+  "usage": {
+    "prompt_tokens": 1332,
+    "completion_tokens": 3424,
+    "reasoning_tokens": 2442
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

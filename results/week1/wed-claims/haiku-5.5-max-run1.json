@@ -1,0 +1,23 @@
+{
+  "day": "wed-claims",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:22:31+00:00",
+  "http_status": 200,
+  "latency_s": 80.71,
+  "answer": "**Total: SGD 607.55** (12 claims)\n\n- **SGD claims (10):** C-1101, C-1102, C-1103, C-1106, C-1111, C-1112, C-1113, C-1114, C-1115, C-1122 = **SGD 555.76**\n- **MYR claims (2):** C-1104 (MYR 120.00 → SGD 34.80) and C-1105 (MYR 58.60 → SGD 16.99) = **SGD 51.79**\n\nRounding each conversion or the total gives the same answer. All amounts are used as recorded, GST-inclusive.\n\n**Left out (10 claims)**\n\n| Claim | Amount | Reason |\n|---|---|---|\n| C-1107 | SGD 10.00 | Duplicate receipt R-55019, already counted on C-1102 |\n| C-1108 | SGD 180.00 | Status Pending |\n| C-1109 | SGD 212.30 | Status Rejected |\n| C-1110 | SGD 22.10 | Dated 29 Oct 2026, not November |\n| C-1116 | SGD 27.60 | Duplicate receipt R-55047, already counted on C-1106 |\n| C-1117 | SGD 96.40 | Customer Service team, not Operations |\n| C-1118 | SGD 19.80 | Procurement team, not Operations |\n| C-1119 | SGD 142.00 | Finance team, not Operations |\n| C-1120 | SGD 24.30 | Customer Service team, not Operations; also Pending |\n| C-1121 | SGD 10.00 | Dated 30 Oct 2026, not November |\n\n**Notes**\n- Duplicates are matched on receipt number. Both are repeat submissions by the same employee (Raj Kumar and Kelvin Ong). I kept the earlier claim in each pair (C-1102 and C-1106). The amounts match, so the total is the same either way.\n- C-1113 is also a SGD 10.00 overtime dinner, but it has its own receipt number (R-55104), so it stays in.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796314952-OT1EqtVDAWRzNTwGFNwa",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 21077,
+    "reasoning_tokens": 20393
+  },
+  "cost_usd": 0.0106872,
+  "error": null
+}

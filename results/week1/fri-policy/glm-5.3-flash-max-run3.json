@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "glm-5.3-flash-max",
+  "model": "z-ai/glm-5.3-flash",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:18:33+00:00",
+  "http_status": 200,
+  "latency_s": 31.96,
+  "answer": "**1. Annual leave in 2027 — 16 days** (Section 3.1)\nLeave depends on completed years of service on 1 January. You joined 1 March 2023, so on 1 January 2027 you'll have completed 3 years (your 4th year completes on 1 March 2027). That falls in the \"2 to 3\" band → 16 days. The pro-rating rule only applies in your joining year, so it doesn't affect 2027.\n\n**2. Carry-forward — up to 5 days, use by 31 March 2027** (Section 3.2)\nYou can carry a maximum of 5 of your 7 remaining days into 2027, and carried-forward days must be used by 31 March 2027 or they lapse. The other 2 days will lapse on 31 December 2026.\n\n**3. WFH on Monday 30 November — No** (Section 4.2)\nPeak season runs 1 November – 31 January, and during peak season Operations and Warehouse staff must be on site every Monday. 30 November is a Monday, so the working-from-home allowance in Section 4.1 doesn't apply that day.\n\n**4. Meal allowance — S$10 only, for 19 November** (Section 5.2)\nBoth days qualify (you worked past 8:30pm on a weekday), but the 60-day claim window matters:\n- **Tuesday 15 September:** the 60-day deadline was 14 November 2026 — it has passed, so this claim can no longer be paid.\n- **Thursday 19 November:** the deadline is 18 January 2027, so you can still claim the S$10. Submit it through the claims portal (Section 5.3).\n\n**5. Year-end dinner budget — the handbook doesn't say** (Section 6.1)\nSection 6.1 covers the year-end dinner but specifies no budget. Note that the S$30 per person figure belongs to Section 6.2 and applies to team bonding activities only — not the dinner.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Wafer",
+  "generation_id": "gen-1796318314-YhlUVAnJS0J1rghX6RKm",
+  "usage": {
+    "prompt_tokens": 974,
+    "completion_tokens": 3393,
+    "reasoning_tokens": 2947
+  },
+  "cost_usd": 0.00066522,
+  "error": null
+}

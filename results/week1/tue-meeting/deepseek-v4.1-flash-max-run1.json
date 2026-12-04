@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:17:49+00:00",
+  "http_status": 200,
+  "latency_s": 42.4,
+  "answer": "**Alex’s action items**\n- **Wed 25 Nov, 12:00** — Send Mei Ling the list of September deliveries >3 days late.\n- **Thu 26 Nov, 12:00** — Send Shirley the **one-page** SwiftLane vs Kargo comparison: cost/parcel, on-time rate, switching requirements.\n- **Fri 27 Nov** — Draft the December cut-off customer notice and send it to Mei Ling for review.\n- **Before 5 Dec** — Set up the 30-min Kargo account-manager call with Farid; send him slot options.\n- **By 10 Dec** — Submit November claims; Johor trip claims in ringgit.\n\n**Courier**\n- Working position: move to **Kargo from 1 Jan** unless your comparison shows a problem. **Not final** — Shirley decides Thursday after seeing your one-page. SwiftLane is not told until then.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Pearl Research",
+  "generation_id": "gen-1796314670-PoamyTnuIEmAbbBNrSe8",
+  "usage": {
+    "prompt_tokens": 1849,
+    "completion_tokens": 8489,
+    "reasoning_tokens": 8293
+  },
+  "cost_usd": 0.00265764,
+  "error": null
+}

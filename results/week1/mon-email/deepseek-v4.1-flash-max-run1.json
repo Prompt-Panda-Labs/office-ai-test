@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:12:04+00:00",
+  "http_status": 200,
+  "latency_s": 37.17,
+  "answer": "To: Shirley Goh <shirley.goh@lumenfreight.example>  \nCc: Farid Rahman  \nSubject: Re: Q3\n\nShirley,\n\nUnderstood on Q3 — 91% against the 95% target is not where we need it to be.\n\nI’m taking “the vendor thing” to mean the SwiftLane/Kargo comparison; let me know if you meant something else. I’ll loop Farid in this morning and come back to you with a clear status and proposed next steps before Thursday, aimed at getting this sorted.\n\nI’m out Wednesday afternoon for a dental appointment, so I’ll make sure you have the update before I go.\n\nBest,  \nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Makora",
+  "generation_id": "gen-1796314325-VB9sOvtQJ1j91qllbVpa",
+  "usage": {
+    "prompt_tokens": 300,
+    "completion_tokens": 4280,
+    "reasoning_tokens": 4130
+  },
+  "cost_usd": 0.003469,
+  "error": null
+}

@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# keys never get committed; .env.example lists the names only
+.env
+.env.*
+!.env.example
+# the blind-grading key stays local until grading is finished
+grading/**/key-*.json

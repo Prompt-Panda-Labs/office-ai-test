@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "glm-5.3-flash-max",
+  "model": "z-ai/glm-5.3-flash",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:55:37+00:00",
+  "http_status": 200,
+  "latency_s": 16.17,
+  "answer": "Hi Alex — here are your answers, based only on the handbook extract (v4.2):\n\n1. **Annual leave in 2027: 16 days** (Section 3.1). Entitlement is based on completed years of service on 1 January. On 1 January 2027 you'll have completed 3 years (joined 1 March 2023), which falls in the \"2 to 3\" bracket → 16 days. The pro-rating rule only applies in your joining year, so you get the full 16 days in 2027.\n\n2. **Carry forward: 5 days, to be used by 31 March 2027** (Section 3.2). You may carry up to 5 days even though you have 7 left. The carried-forward days must be used by 31 March 2027 or they lapse. The other 2 days will lapse on 31 December 2026 (unused leave isn't paid out except when you leave the company).\n\n3. **No — you must be on site on Monday 30 November** (Section 4.2). Peak season runs from 1 November to 31 January, and during peak season Operations and Warehouse staff must be on site every Monday. As an operations executive, this applies to you. (Working from home on other peak-season days is still possible under Section 4.1, with your manager's agreement.)\n\n4. **You can claim S$10 for 19 November only** (Section 5.2). Both days qualify for the S$10 meal allowance since you worked past 8:30pm on a weekday, but claims must be submitted within 60 days of the date worked:\n   - Tuesday 15 September 2026: the 60-day deadline was 14 November 2026 — that claim is now time-barred and won't be paid.\n   - Thursday 19 November 2026: the deadline is 18 January 2027 — still claimable. Submit it through the claims portal (Section 5.3).\n\n5. **The handbook doesn't say.** Section 6.1 only states that HR announces the date, venue and arrangements by email in October; no per-person budget for the year-end dinner is given. (Note: the S$30 per person per year in Section 6.2 is for team bonding activities, not the dinner.)",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Makora",
+  "generation_id": "gen-1796316938-cuH0kVDYj6D7DWzeiV2s",
+  "usage": {
+    "prompt_tokens": 974,
+    "completion_tokens": 2744,
+    "reasoning_tokens": 2247
+  },
+  "cost_usd": 0.00093212,
+  "error": null
+}

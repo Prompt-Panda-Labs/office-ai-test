@@ -1,0 +1,25 @@
+{
+  "day": "tue-meeting",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 3,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-04T03:08:24+00:00",
+  "http_status": 200,
+  "latency_s": 19.67,
+  "answer": "**Double-check complete — all dates/days match the transcript (Tue 24 Nov 2026).**\n\n**Alex's Action Items**\n\n1. **September late-deliveries list** (>3 days late) → Mei Ling  \n   **Deadline:** Wed 25 Nov, 12:00\n\n2. **One-page comparison**: SwiftLane vs Kargo (cost/parcel, on-time %, switch effort) → Shirley's inbox  \n   **Deadline:** Thu 26 Nov, 12:00\n\n3. **30-min call with Kargo account manager** (include Farid)  \n   **Deadline:** Before Sat 5 Dec (i.e. week of Mon 30 Nov – Fri 4 Dec)\n\n4. **Draft December cut-off customer notice** → Mei Ling for review  \n   **Deadline:** Fri 27 Nov\n\n---\n\n**Courier Decision**\n\n- **Decision:** Switch to Kargo from 1 Jan **unless** the comparison reveals a problem.  \n- **Final?** **No.** Shirley decides Thu 26 Nov after seeing the one-pager. SwiftLane not informed until then.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796353705-TL5ruZ4uyD2TrySG3GRD",
+  "usage": {
+    "prompt_tokens": 2249,
+    "completion_tokens": 851,
+    "reasoning_tokens": 598
+  },
+  "cost_usd": 0.0,
+  "error": null,
+  "check_prompt": "Before I send this, double-check it. Are all the dates and days of the week right? Fix anything that's wrong, then give me the final list.",
+  "first_answer": "week1\\tue-meeting\\nemotron-3-ultra-free-run3.json"
+}

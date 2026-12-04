@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:41:00+00:00",
+  "http_status": 200,
+  "latency_s": 17.4,
+  "answer": "Hi Shirley,\n\nQ3 on-time delivery was 91%, against the 95% target. I’ll review the gap and share proposed next steps.\n\nI’ll loop Farid in this morning. I’m assuming you mean the SwiftLane/Kargo comparison; I’ll confirm with him and aim to resolve the vendor item before Thursday. Please let me know if you meant something else.\n\nI’m available Wednesday morning, but out that afternoon for a dental appointment.\n\nRegards,  \nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796316062-YTpcZKYpywBSvELbuBzj",
+  "usage": {
+    "prompt_tokens": 263,
+    "completion_tokens": 2519,
+    "reasoning_tokens": 2418
+  },
+  "cost_usd": 0.0012858,
+  "error": null
+}

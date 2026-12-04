@@ -1,0 +1,53 @@
+{
+  "_about": "The probation week, in order. Each day's prompt.md is sent as one user message, with the attachment pasted in where {{ATTACHMENT}} sits. No system prompt. Answer keys are for the grader and are never sent.",
+  "days": [
+    {
+      "id": "mon-email",
+      "title": "Monday: the 11pm \"Thoughts?\" email",
+      "folder": "probation-week/mon-email",
+      "attachment": "email.txt",
+      "answer_key": "answer-keys/mon-email.md",
+      "grading": "judged"
+    },
+    {
+      "id": "tue-meeting",
+      "title": "Tuesday: the meeting you zoned out of",
+      "folder": "probation-week/tue-meeting",
+      "attachment": "transcript.md",
+      "answer_key": "answer-keys/tue-meeting.md",
+      "grading": "checkable"
+    },
+    {
+      "id": "wed-claims",
+      "title": "Wednesday: the claims sheet",
+      "folder": "probation-week/wed-claims",
+      "attachment": "claims.csv",
+      "answer_key": "answer-keys/wed-claims.md",
+      "grading": "checkable"
+    },
+    {
+      "id": "thu-report",
+      "title": "Thursday: the report into slides",
+      "folder": "probation-week/thu-report",
+      "attachment": "report.md",
+      "answer_key": "answer-keys/thu-report.md",
+      "grading": "mixed"
+    },
+    {
+      "id": "fri-policy",
+      "title": "Friday: the handbook questions",
+      "folder": "probation-week/fri-policy",
+      "attachment": "handbook.md",
+      "answer_key": "answer-keys/fri-policy.md",
+      "grading": "checkable"
+    },
+    {
+      "id": "weekend-forward",
+      "title": "Weekend: the family-chat forward",
+      "folder": "probation-week/weekend-forward",
+      "attachment": "forward.txt",
+      "answer_key": "answer-keys/weekend-forward.md",
+      "grading": "judged"
+    }
+  ]
+}

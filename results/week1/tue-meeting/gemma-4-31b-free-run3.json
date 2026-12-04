@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "gemma-4-31b-free",
+  "model": "google/gemma-4-31b-it:free",
+  "effort": null,
+  "run": 3,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T17:04:03+00:00",
+  "http_status": 429,
+  "latency_s": 0.11,
+  "answer": null,
+  "finish_reason": null,
+  "truncated": false,
+  "provider": null,
+  "generation_id": null,
+  "usage": {
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "reasoning_tokens": null
+  },
+  "cost_usd": 0.0,
+  "error": "HTTP 429: Provider returned error"
+}

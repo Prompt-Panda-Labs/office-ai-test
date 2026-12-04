@@ -1,0 +1,23 @@
+{
+  "day": "wed-claims",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:46:48+00:00",
+  "http_status": 200,
+  "latency_s": 53.17,
+  "answer": "**Total: SGD 607.55**\n\n- SGD claims (10): SGD 555.76\n- MYR claims (2): MYR 178.60 × 0.29 = SGD 51.79 (C-1104: SGD 34.80; C-1105: SGD 16.99, from 16.994)\n\n**Included (12):** C-1101, C-1102, C-1103, C-1104, C-1105, C-1106, C-1111, C-1112, C-1113, C-1114, C-1115, C-1122\n\n**Left out (10):**\n\n| Claim | Staff | Amount | Reason |\n|---|---|---|---|\n| C-1107 | Raj Kumar | SGD 10.00 | Duplicate of receipt R-55019 (C-1102 counted) |\n| C-1116 | Kelvin Ong | SGD 27.60 | Duplicate of receipt R-55047 (C-1106 counted) |\n| C-1108 | Priya Nair | SGD 180.00 | Status Pending |\n| C-1109 | Kelvin Ong | SGD 212.30 | Status Rejected |\n| C-1120 | Mei Ling Chua | SGD 24.30 | Status Pending; Customer Service team |\n| C-1110 | Alex Tan | SGD 22.10 | Dated 29 Oct 2026 |\n| C-1121 | Raj Kumar | SGD 10.00 | Dated 30 Oct 2026 |\n| C-1117 | Mei Ling Chua | SGD 96.40 | Customer Service team |\n| C-1118 | Farid Rahman | SGD 19.80 | Procurement team |\n| C-1119 | Joanne Lee | SGD 142.00 | Finance team |\n\nC-1121 may be misdated. Its receipt number, R-55140, is higher than every November receipt in the sheet, so the date could be a keying error. I've left it out under the date rule. If Raj confirms it's a November claim, the total becomes SGD 617.55.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796316409-en5wP2lmnU4eWNhFv2dA",
+  "usage": {
+    "prompt_tokens": 1487,
+    "completion_tokens": 14285,
+    "reasoning_tokens": 13623
+  },
+  "cost_usd": 0.0072912,
+  "error": null
+}

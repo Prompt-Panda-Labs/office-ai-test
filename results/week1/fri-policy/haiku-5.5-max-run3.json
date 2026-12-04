@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:19:05+00:00",
+  "http_status": 200,
+  "latency_s": 118.79,
+  "answer": "**1. 16 days (Section 3.1)**\n\nYour entitlement depends on the years of service you've completed on 1 January. On 1 January 2027 you will have completed 3 years (you joined on 1 March 2023), which falls in the \"2 to 3\" band. You reach 4 years on 1 March 2027, so your entitlement rises to 18 days from 2028.\n\n**2. Carry over 5 days, and use them by 31 March 2027 (Section 3.2)**\n\nYou can carry 5 of your 7 days into 2027. Those 5 must be used by 31 March 2027 or they lapse. The other 2 days lapse on 31 December 2026, and unused leave isn't paid out in cash unless you leave the company.\n\nPeak season is in effect, so leave needs four weeks' notice and can be declined if the roster can't cover it (Sections 3.4 and 4.2). For example, to take leave on 31 December, you'd need to apply by 3 December. If you want to use the 2 days before they lapse, apply soon.\n\n**3. No, if you're Operations staff. The handbook doesn't confirm whether your role counts (Section 4.2).**\n\nDuring peak season (1 November to 31 January), Operations and Warehouse staff must be on site every Monday. 30 November falls in peak season, so if you're in that group, you must be on site that day. Your title suggests Operations, but the handbook doesn't say how job titles map to these groups, so check with your manager or HR.\n\nIf you're Office staff instead, the Monday rule doesn't apply and the usual rule does: you can work from home up to 2 days a week, agreed with your manager in advance (Section 4.1). The handbook doesn't say how far ahead that has to be, and your manager can still ask you to come in.\n\n**4. S$10, for 19 November only (Section 5.2)**\n\n- **15 September:** This can't be claimed. The 60-day window closed on 14 November 2026, and claims made after 60 days won't be paid.\n- **19 November:** You can still claim S$10. It was a Thursday, not a public holiday, and you worked past 8:30pm. No receipt is needed. The deadline is 18 January 2027, so claim it now rather than waiting.\n\nSubmit the claim through the claims portal. Your manager approves it, and Finance pays it with your monthly salary (Section 5.3).\n\n**5. The handbook doesn't say (Section 6.1)**\n\nSection 6.1 confirms there is a year-end dinner for all staff each December, and that HR announces the date, venue and arrangements by email in October. It doesn't give a budget per person. The S$30 per person in Section 6.2 is for team bonding, not the year-end dinner, so I wouldn't apply it here. Check HR's October email, or ask HR.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796318346-GZprbWNeTavNIQQNsw4q",
+  "usage": {
+    "prompt_tokens": 1395,
+    "completion_tokens": 29687,
+    "reasoning_tokens": 28783
+  },
+  "cost_usd": 0.014983,
+  "error": null
+}

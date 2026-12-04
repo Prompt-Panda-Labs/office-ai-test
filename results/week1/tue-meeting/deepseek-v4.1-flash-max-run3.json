@@ -1,0 +1,23 @@
+{
+  "day": "tue-meeting",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:04:33+00:00",
+  "http_status": 200,
+  "latency_s": 48.92,
+  "answer": "All dates 2026.\n\n**Your action items**\n- **Wed 25 Nov, 12:00** — Send Mei Ling the Sept deliveries >3 days late list.\n- **Thu 26 Nov, 12:00** — One-page SwiftLane vs Kargo comparison to Shirley: cost/parcel, on-time rate, switching requirements. Not a deck.\n- **Before 5 Dec** — Set up 30-min Kargo account manager call; include Farid. Send him slots.\n- **Fri 27 Nov** — Draft December customer cut-off notice; send to Mei Ling for review.\n- **By 10 Dec** — Submit November claims (Johor trip claims in ringgit). General reminder.\n\n**Courier**\n- Provisional: move to **Kargo from 1 Jan** unless your comparison shows something bad.\n- **Not final** — Shirley makes the final call **Thu 26 Nov** after seeing your one-page comparison. No word to SwiftLane until then.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Reka",
+  "generation_id": "gen-1796317475-dkaMfe6AIAFmSFu4eygJ",
+  "usage": {
+    "prompt_tokens": 1849,
+    "completion_tokens": 3796,
+    "reasoning_tokens": 3588
+  },
+  "cost_usd": 0.0020829,
+  "error": null
+}

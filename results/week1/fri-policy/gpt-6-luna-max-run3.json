@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "gpt-6-luna-max",
+  "model": "openai/gpt-6-luna",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:21:04+00:00",
+  "http_status": 200,
+  "latency_s": 47.76,
+  "answer": "1. **16 days** in 2027. On 1 January 2027, you will have completed 3 years of service, which falls in the 2–3 year band. **Section 3.1**\n\n2. You can carry **up to 5 days** into 2027. If the other 2 days remain unused at year-end, they lapse on 31 December 2026. Use the carried days by **31 March 2027** or they lapse. **Section 3.2**\n\n3. **No.** 30 November is during peak season, when Operations staff must be on site every Monday. The general work-from-home option requires advance manager agreement, but does not remove that Monday rule. **Sections 4.1–4.2**\n\n4. You can still claim **S$10 for 19 November**, because it was within the 60-day claim window and you worked past 8:30pm. However, the handbook excludes public holidays and does not say whether that date was one, so this is claimable only if it was **not** a public holiday. The 15 September claim is outside the 60-day window and can no longer be claimed. Submit eligible claims through the claims portal. **Sections 5.2–5.3**\n\n5. **The handbook doesn’t state a per-person budget for the year-end dinner.** The S$30 per-person amount is for team bonding, not the dinner. **Sections 6.1–6.2**",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "OpenAI",
+  "generation_id": "gen-1796318465-FpjTW83NW24AwQQWUPqz",
+  "usage": {
+    "prompt_tokens": 963,
+    "completion_tokens": 6017,
+    "reasoning_tokens": 5696
+  },
+  "cost_usd": 0.0031048,
+  "error": null
+}

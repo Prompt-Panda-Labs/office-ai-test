@@ -1,0 +1,23 @@
+claim_id,staff,team,date,category,description,receipt_no,amount,currency,status
+C-1101,Alex Tan,Operations,2026-11-03,Transport,Grab to Jurong hub,R-55012,18.40,SGD,Approved
+C-1102,Raj Kumar,Operations,2026-11-04,Meals,Overtime dinner,R-55019,10.00,SGD,Approved
+C-1103,Priya Nair,Operations,2026-11-06,Supplies,Packing tape and markers,R-55031,46.85,SGD,Approved
+C-1104,Alex Tan,Operations,2026-11-07,Travel,Johor Bahru site visit - fuel,R-JB0042,120.00,MYR,Approved
+C-1105,Alex Tan,Operations,2026-11-07,Travel,Johor Bahru site visit - lunch,R-JB0043,58.60,MYR,Approved
+C-1106,Kelvin Ong,Operations,2026-11-10,Transport,Taxi after late shift,R-55047,27.60,SGD,Approved
+C-1107,Raj Kumar,Operations,2026-11-12,Meals,Overtime dinner,R-55019,10.00,SGD,Approved
+C-1108,Priya Nair,Operations,2026-11-13,Training,First aid course,R-55063,180.00,SGD,Pending
+C-1109,Kelvin Ong,Operations,2026-11-14,Entertainment,Team lunch,R-55070,212.30,SGD,Rejected
+C-1110,Alex Tan,Operations,2026-10-29,Transport,Grab to client,R-54988,22.10,SGD,Approved
+C-1111,Siti Aminah,Operations,2026-11-17,Supplies,Label printer rolls,R-55088,63.20,SGD,Approved
+C-1112,Raj Kumar,Operations,2026-11-18,Transport,Parking at Tuas,R-55091,8.56,SGD,Approved
+C-1113,Alex Tan,Operations,2026-11-20,Meals,Overtime dinner,R-55104,10.00,SGD,Approved
+C-1114,Siti Aminah,Operations,2026-11-21,Transport,Grab to Changi cargo,R-55110,31.25,SGD,Approved
+C-1115,Priya Nair,Operations,2026-11-24,Supplies,Safety vests (5),R-55122,89.90,SGD,Approved
+C-1116,Kelvin Ong,Operations,2026-11-23,Transport,Taxi after late shift,R-55047,27.60,SGD,Approved
+C-1117,Mei Ling Chua,Customer Service,2026-11-05,Meals,Team lunch,R-55026,96.40,SGD,Approved
+C-1118,Farid Rahman,Procurement,2026-11-11,Transport,Grab to vendor,R-55052,19.80,SGD,Approved
+C-1119,Joanne Lee,Finance,2026-11-19,Supplies,Printer toner,R-55097,142.00,SGD,Approved
+C-1120,Mei Ling Chua,Customer Service,2026-11-23,Transport,Taxi to client,R-55128,24.30,SGD,Pending
+C-1121,Raj Kumar,Operations,2026-10-30,Meals,Overtime dinner,R-55140,10.00,SGD,Approved
+C-1122,Siti Aminah,Operations,2026-11-24,Training,Forklift refresher,R-55133,250.00,SGD,Approved

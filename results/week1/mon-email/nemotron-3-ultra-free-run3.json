@@ -1,0 +1,23 @@
+{
+  "day": "mon-email",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 3,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T17:00:38+00:00",
+  "http_status": 200,
+  "latency_s": 7.82,
+  "answer": "Subject: Re: Q3\n\nHi Shirley,\n\nThanks for the note. Q3 came in at 91% on-time against the 95% target — I’ve pulled the breakdown by route and exception category and will share it by midday.\n\nOn the vendor comparison: I assume you mean the SwiftLane vs Kargo evaluation. I’ll loop Farid in today so we can align on scope and timeline before Thursday.\n\nFlagging that I’m out Wednesday afternoon for a dental appointment, but reachable by phone if anything urgent comes up.\n\nBest,\nAlex",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796317239-Tfxja3EVQEv25hMOTEOY",
+  "usage": {
+    "prompt_tokens": 297,
+    "completion_tokens": 288,
+    "reasoning_tokens": 172
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

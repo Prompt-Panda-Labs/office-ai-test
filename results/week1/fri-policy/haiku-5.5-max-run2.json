@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 2,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:55:53+00:00",
+  "http_status": 200,
+  "latency_s": 107.6,
+  "answer": "**1. Annual leave in 2027: 16 days (section 3.1)**\n\nYour entitlement depends on your completed years of service on 1 January. You joined on 1 March 2023, so on 1 January 2027 you will have completed 3 years. That falls in the \"2 to 3\" band, which gives 16 days under the current handbook (version 4.2).\n\n**2. Carrying leave into 2027: up to 5 days, to be used by 31 March 2027 (sections 3.2 and 3.4)**\n\nYou can carry 5 of your 7 days. The other 2 lapse on 31 December 2026, and unused leave isn't paid out in cash (section 3.2). If you want to use those 2 days this year, peak-season leave needs four weeks' notice (section 3.4), so the latest you could apply for leave on 31 December is 3 December. Your manager may also decline peak-season leave if the roster can't cover it.\n\n**3. Working from home on Monday 30 November: depends on your staff group (sections 2.1, 2.2, 4.1 and 4.2)**\n\n30 November falls in peak season, which runs from 1 November to 31 January (section 4.2). The handbook doesn't say whether an operations executive counts as Office staff (2.1) or Operations and Warehouse staff (2.2), so I can't confirm which rule applies to you.\n\n- **If you're Operations or Warehouse staff:** No. During peak season you must be on site every Monday (4.2).\n- **If you're Office staff:** The Monday rule doesn't apply. You can work from home that day if your manager agreed in advance and it stays within two days a week (4.1). Your manager can still ask you to come in.\n\nPlease confirm your staff group with HR before assuming either way.\n\n**4. Meal allowance: S$10, for 19 November only (section 5.2)**\n\n- **Tuesday 15 September:** Not claimable. Claims must be made within 60 days of the date you worked, and that window closed on 14 November. The handbook gives no exception for late claims.\n- **Thursday 19 November:** Claimable. You worked past 8:30pm on a weekday, and neither date is a public holiday. The deadline is 18 January 2027.\n\nSubmit the claim through the claims portal. Your manager approves it, and Finance pays it with your monthly salary (section 5.3). No receipt is needed (section 5.2).\n\n**5. Year-end dinner budget: not stated in the handbook**\n\nSection 6.1 confirms that Lumen holds a year-end dinner for all staff each December, but it gives no per-person budget. HR announces the date, venue and arrangements by email in October, so check that email or ask HR. The S$30 per person limit in section 6.2 is for team bonding, and the handbook doesn't say it applies to the year-end dinner.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796316954-kxEsQHUQL4Jlv7XyNeYo",
+  "usage": {
+    "prompt_tokens": 1395,
+    "completion_tokens": 26716,
+    "reasoning_tokens": 25803
+  },
+  "cost_usd": 0.0134975,
+  "error": null
+}

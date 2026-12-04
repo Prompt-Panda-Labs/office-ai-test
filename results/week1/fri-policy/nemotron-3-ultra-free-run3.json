@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "nemotron-3-ultra-free",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "effort": "high",
+  "run": 3,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T17:16:29+00:00",
+  "http_status": 200,
+  "latency_s": 53.62,
+  "answer": "**1. How many days of annual leave will I get in 2027?**  \nSection 3.1: You will get **16 days**. Your completed years of service on 1 January 2027 will be 3 (joined 1 March 2023), which falls in the “2 to 3” bracket.\n\n**2. I still have 7 days of annual leave left this year. How many can I carry into 2027, and by when do I have to use them?**  \nSection 3.2: You may carry **up to 5 days** into 2027. The carried‑forward days must be used by **31 March 2027**; any unused carried‑forward days lapse after that date. The remaining 2 days (beyond the 5‑day limit) will lapse on 31 December 2026.\n\n**3. Can I work from home next Monday, 30 November?**  \nSection 4.2: **No.** Peak season runs from 1 November to 31 January, and during this period Operations and Warehouse staff **must be on site every Monday**. 30 November is a Monday within peak season.\n\n**4. I worked until 9pm on Tuesday 15 September and on Thursday 19 November, and haven't claimed the meal allowance for either. What can I still claim?**  \nSection 5.2: You can claim **S$10 for 19 November only**. The allowance is claimable for weekday work past 8:30pm, but claims must be submitted within 60 days of the work date.  \n- 15 September is more than 60 days before 27 November → claim lapsed.  \n- 19 November is within 60 days → claim allowed.\n\n**5. What's the budget per person for the year-end dinner?**  \nThe handbook does not specify a budget for the year‑end dinner. Section 6.1 only states that HR announces the date, venue and arrangements by email in October. (Section 6.2 gives a budget of S$30 per person per year for team‑bonding activities, but that is separate from the year‑end dinner.)",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Nvidia",
+  "generation_id": "gen-1796318190-vrgTFywPnH38cZ9LjkSZ",
+  "usage": {
+    "prompt_tokens": 1025,
+    "completion_tokens": 1927,
+    "reasoning_tokens": 1434
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

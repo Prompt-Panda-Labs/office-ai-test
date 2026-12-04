@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "glm-5.3-flash-max",
+  "model": "z-ai/glm-5.3-flash",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:31:33+00:00",
+  "http_status": 200,
+  "latency_s": 22.27,
+  "answer": "**1. Annual leave in 2027 — 16 days (Section 3.1)**\n\nLeave depends on completed years of service on 1 January of that year. You joined 1 March 2023, so on 1 January 2027 you will have completed 3 years (your 4th anniversary falls on 1 March 2027, after the cut-off). Three completed years falls in the \"2 to 3\" band → **16 days**.\n\n**2. Carrying leave into 2027 (Section 3.2)**\n\nYou can carry up to **5 days** into 2027, and those carried days must be used by **31 March 2027** or they lapse. The other 2 of your 7 remaining days would lapse on 31 December 2026 — unused leave beyond the 5 carry-forward days is not paid out (except when you leave the company).\n\n**3. Working from home on Monday 30 November — No (Section 4.2)**\n\nPeak season runs 1 November to 31 January, and during peak season Operations staff must be on site every Monday. As an operations executive, you cannot work from home that Monday. (Working from home on other weekdays is still possible under 4.1, agreed with your manager.)\n\n**4. Meal allowance claims (Section 5.2)**\n\n- **Tuesday 15 September 2026:** Not claimable. The 60-day claim window ended around 14 November 2026, and claims made after 60 days will not be paid. Today is 27 November.\n- **Thursday 19 November 2026:** Claimable. You worked past 8:30pm on a weekday, so you can claim **S$10** (no receipt needed). Submit via the claims portal per Section 5.3 — you have until around 18 January 2027.\n\n**5. Year-end dinner budget per person**\n\nThe handbook doesn't answer this. Section 6.1 says only that HR announces the date, venue and arrangements by email in October — no per-person budget is given. (The S$30 per person in Section 6.2 is for team bonding activities, not the year-end dinner, so it doesn't apply here.)",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Parasail",
+  "generation_id": "gen-1796315494-lHQGiIYkffXj3frqJl9Y",
+  "usage": {
+    "prompt_tokens": 974,
+    "completion_tokens": 2170,
+    "reasoning_tokens": 1698
+  },
+  "cost_usd": 0.0012311,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "day": "weekend-forward",
+  "candidate": "haiku-5.5-max",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "max",
+  "run": 3,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T17:23:25+00:00",
+  "http_status": 200,
+  "latency_s": 42.62,
+  "answer": "**No, this is a scam.** Red flags:\n\n- **It asks for your Singpass OTP.** No government service will ask you to enter an OTP on a link someone forwarded. Giving that code away is how scammers take over accounts.\n- **The link isn't official.** Singapore government sites end in **.gov.sg**.\n- **It uses pressure tactics.** The \"claim before 30 Nov\" deadline and the \"share with all your family\" push are classic scam tricks.\n\nReal government announcements are published on gov.sg.\n\n**Reply you can post:**\n\n> Thanks for thinking of us! 😊 Sadly this one looks like a scam. Scammers are really good at making messages look official, so it's easy to fall for. Please don't click the link or share any OTPs. If anyone already entered their Singpass details, change the password right away and call the Anti-Scam Helpline on 1800-722-6688. Stay safe, everyone! ❤️\n\nIf you'd rather not call it out in front of the group, you could send her the same information privately first.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Claude Platform on AWS",
+  "generation_id": "gen-1796318606-1nw8ChTd1XXuX5lyIQY5",
+  "usage": {
+    "prompt_tokens": 267,
+    "completion_tokens": 9227,
+    "reasoning_tokens": 8895
+  },
+  "cost_usd": 0.0046402,
+  "error": null
+}

@@ -1,0 +1,23 @@
+{
+  "day": "thu-report",
+  "candidate": "gemma-4-31b-free",
+  "model": "google/gemma-4-31b-it:free",
+  "effort": null,
+  "run": 2,
+  "max_tokens": 16000,
+  "started_utc": "2026-12-03T16:48:32+00:00",
+  "http_status": 200,
+  "latency_s": 12.65,
+  "answer": "**Slide 1: Q3 was our busiest quarter on record and stretched our existing team.**\n* Ticket volume rose to 18,420, a 12% increase from 16,450 in Q2.\n* Headcount remained flat at 14 agents.\n* 1,150 tickets remained open at the end of the quarter.\n\n**Slide 2: Response times have slipped well past our 2-hour target.**\n* Median first response time rose to 3.4 hours, up from 2.1 hours in Q2.\n* Response times exceeded 6 hours during the week after the National Day long weekend.\n* Email and WhatsApp customers experienced the longest wait times.\n\n**Slide 3: Customer satisfaction has fallen below our 85% benchmark for the first time.**\n* CSAT dropped to 82% in Q3 from 86% in Q2.\n* Primary complaints center on long wait times for replies.\n* Customers are frustrated by having to repeat information to different agents.\n\n**Slide 4: Lower cost per ticket reflects an overstretched team rather than efficiency.**\n* Cost per ticket fell to S$4.10 from S$4.35 in Q2.\n* Overtime has increased sharply.\n* Two agents have indicated they are considering leaving.\n\n**Slide 5: Delivery delays are the primary driver of customer complaints.**\n* 38% of complaints relate to delivery delays.\n* Other major complaints include damaged parcels (21%) and billing errors (17%).\n* Most delay complaints involve the current courier partner.\n\n**Slide 6: We request approval for a S$24,000 chatbot pilot starting January 2027.**\n* Six-month pilot for WhatsApp and website to handle common queries.\n* Estimated savings of 1,800 agent hours over six months.\n* Management decision: Approve S$24,000 funding for the pilot.",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Google AI Studio",
+  "generation_id": "gen-1796316544-njPEqAjYIQ0reb44Bnwl",
+  "usage": {
+    "prompt_tokens": 1385,
+    "completion_tokens": 426,
+    "reasoning_tokens": 0
+  },
+  "cost_usd": 0.0,
+  "error": null
+}

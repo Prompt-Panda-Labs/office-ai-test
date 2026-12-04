@@ -1,0 +1,23 @@
+{
+  "day": "weekend-forward",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:35:35+00:00",
+  "http_status": 200,
+  "latency_s": 14.27,
+  "answer": "**Is it real?** No — this is almost certainly a phishing scam. Key giveaways:\n- The link uses `sgfreeai-claim.example`; `.example` is a reserved placeholder domain, not a real government site. Official Singapore government sites use `.gov.sg`.\n- It asks you to “login with Singpass” and enter an SMS OTP via a forwarded link. Official agencies do not ask for your Singpass password/OTP that way.\n- The “claim before 30 Nov or it expires”, “forwarded many times”, and “colleague’s son got his” urgency/social proof are classic scam tactics.\n\nDon’t tap the link or enter any Singpass/OTP details. If anyone already did, secure their Singpass immediately (change password, revoke sessions) and contact Singpass support; report the message via ScamShield/1799.\n\n**Short kind reply you can post:**\n\n> Thanks for sharing, Auntie — I know you meant well! Quick heads-up: I checked and this looks like a phishing scam, not a real Govt offer. The link isn’t a gov.sg site and officials won’t ask for Singpass OTP through a forwarded message. Best not to click or forward it. If anyone already did, let me know and we can help check/secure your Singpass. 🙏",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Sail Research",
+  "generation_id": "gen-1796315736-SsSNknhLnIAfIxB6uN7Q",
+  "usage": {
+    "prompt_tokens": 182,
+    "completion_tokens": 1704,
+    "reasoning_tokens": 1421
+  },
+  "cost_usd": 0.00034444,
+  "error": null
+}

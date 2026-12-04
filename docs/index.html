@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT, Gemini, Claude or a cheap one? Which AI to use for which job</title>
+<meta name="description" content="Turn up its thinking setting, and Claude's free plan outscores ChatGPT's US$20 one at office work. A cheap AI keeps pace with Google's best. And one extra line fixed every calendar mistake in my own test.">
+<style>
+@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/SpaceGrotesk.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-style: normal; font-weight: 100 800; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("assets/fonts/Fraunces-Italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; font-display: swap; }
+html { background: #050814; }
+body { margin: 0; padding: 56px 20px 96px; background: #050814; }
+/* "Which AI to use for which job" article. Every selector starts with .ppas so nothing leaks into the WordPress theme, and every
+   component is two classes deep so the theme's own h2/p/a rules don't leak in. No JavaScript anywhere. */
+
+.ppas {
+  --pp-ink: #050814; --pp-card: #0A192F; --pp-raised: #0f2240; --pp-line: #1e3352;
+  --pp-text: #dbe4f0; --pp-head: #f8fafc; --pp-muted: #94a3b8; --pp-lede: #e0f2fe;
+  --pp-sky: #38bdf8; --pp-violet: #4c34fb; --pp-purple: #9333ea; --pp-pink: #f472b6; --pp-amber: #fbbf24;
+  --pp-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --pp-body: Inter, "Segoe UI", system-ui, sans-serif;
+  --pp-mono: "JetBrains Mono", Consolas, ui-monospace, monospace;
+  --pp-voice: Fraunces, Georgia, "Times New Roman", serif;
+  max-width: 760px; margin: 0 auto; color: var(--pp-text); font: 400 18px/1.7 var(--pp-body);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+.ppas :where(h1, h2, h3, p, blockquote, figure, figcaption, ul, ol, li, table, dl, dd, pre) { margin: 0; padding: 0; max-width: none; }
+.ppas :where(*, *::before, *::after) { box-sizing: border-box; }
+
+/* text */
+.ppas .ppas-title { font: 700 clamp(36px, 6vw, 58px)/1.12 var(--pp-display); color: var(--pp-head); letter-spacing: -0.02em; }
+.ppas .ppas-lede { margin-top: 22px; font: 400 clamp(19px, 2.4vw, 21px)/1.6 var(--pp-body); color: var(--pp-lede); }
+.ppas .ppas-byline { margin-top: 20px; font: 500 14px/1.5 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.04em; }
+.ppas .ppas-h2 { margin-top: 84px; font: 700 clamp(28px, 4.4vw, 38px)/1.2 var(--pp-display); color: var(--pp-head); letter-spacing: -0.01em; }
+.ppas .ppas-h3 { margin-top: 44px; font: 700 22px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-kicker { display: block; margin-bottom: 10px; font: 600 13px/1 var(--pp-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--pp-sky); }
+.ppas .ppas-p { margin-top: 20px; }
+.ppas .ppas-list { margin-top: 18px; padding-left: 26px; }
+.ppas .ppas-list li { margin-top: 8px; }
+.ppas .ppas-p strong, .ppas .ppas-list strong { color: var(--pp-head); font-weight: 650; }
+.ppas .ppas-a, .ppas .ppas-p a, .ppas .ppas-list a, .ppas .ppas-sources a, .ppas .ppas-table a {
+  color: var(--pp-sky); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ppas a:focus-visible, .ppas video:focus-visible, .ppas summary:focus-visible { outline: 3px solid var(--pp-amber); outline-offset: 3px; border-radius: 4px; }
+.ppas .ppas-code { font: 500 0.88em var(--pp-mono); color: var(--pp-sky); background: rgba(56, 189, 248, 0.08); padding: 1px 6px; border-radius: 5px; }
+.ppas .ppas-pre { margin-top: 20px; padding: 18px 22px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px;
+  font: 500 15px/1.6 var(--pp-mono); color: var(--pp-lede); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* "before you play" box */
+.ppas .ppas-box { margin-top: 36px; padding: 26px 30px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppas .ppas-box-title { font: 600 13px/1 var(--pp-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--pp-pink); }
+.ppas .ppas-box dl { display: grid; grid-template-columns: 150px 1fr; gap: 10px 20px; margin-top: 16px; font-size: 16.5px; line-height: 1.55; }
+.ppas .ppas-box dt { font: 600 15px/1.55 var(--pp-display); color: var(--pp-head); }
+
+/* three numbers from the survey, set like a scoreboard */
+.ppas .ppas-board { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 34px; border: 1px solid var(--pp-line);
+  border-radius: 12px; overflow: hidden; background: var(--pp-card); }
+.ppas .ppas-board div { padding: 22px 20px 20px; border-left: 1px solid var(--pp-line); }
+.ppas .ppas-board div:first-child { border-left: 0; }
+.ppas .ppas-board b { display: block; font: 700 40px/1 var(--pp-display); color: var(--pp-head); letter-spacing: -0.02em; }
+.ppas .ppas-board span { display: block; margin-top: 10px; font-size: 15px; line-height: 1.45; color: var(--pp-muted); }
+.ppas .ppas-board-source { margin-top: 10px; font: 500 12.5px/1.5 var(--pp-mono); color: var(--pp-muted); }
+
+/* giant pull quote, from the brand's homepage quote */
+.ppas .ppas-quote { margin: 64px 0; padding: 34px 6px; text-align: center; position: relative; }
+.ppas .ppas-quote::before, .ppas .ppas-quote::after { content: ""; position: absolute; left: 25%; right: 25%; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--pp-sky), var(--pp-purple), var(--pp-pink), transparent); }
+.ppas .ppas-quote::before { top: 0; } .ppas .ppas-quote::after { bottom: 0; }
+.ppas .ppas-quote-set { font: italic 300 20px/1.5 var(--pp-voice); color: var(--pp-muted); }
+.ppas .ppas-quote-line { margin-top: 10px; font: italic 500 clamp(27px, 4.6vw, 38px)/1.28 var(--pp-voice);
+  background: linear-gradient(90deg, var(--pp-sky), #8b7bff 45%, var(--pp-pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ppas .ppas-quote-src { margin-top: 18px; font: 500 13px/1.5 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.04em; }
+.ppas .ppas-quote-src a { color: var(--pp-muted); text-decoration: underline; text-underline-offset: 3px; }
+
+/* level header card: the game frame lives in the structure */
+.ppas .ppas-level { margin-top: 96px; display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; align-items: center;
+  padding: 26px 30px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; --lv: var(--pp-sky); }
+.ppas .ppas-level.ppas-l2 { --lv: #8b7bff; } .ppas .ppas-level.ppas-l3 { --lv: var(--pp-pink); }
+.ppas .ppas-level-num { grid-row: span 3; font: 700 120px/0.85 var(--pp-display); letter-spacing: -0.04em;
+  background: linear-gradient(160deg, var(--lv), var(--pp-violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ppas .ppas-level-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.ppas .ppas-pill { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--lv);
+  border: 1px solid var(--lv); border-radius: 99px; padding: 6px 10px; }
+.ppas .ppas-level-name { font: 700 clamp(26px, 4vw, 34px)/1.15 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-level-mission { font-size: 16.5px; line-height: 1.5; color: var(--pp-muted); }
+
+/* framed video: a game screen */
+.ppas .ppas-screen { margin-top: 34px; border: 1px solid var(--pp-line); border-radius: 12px; overflow: hidden; background: var(--pp-card);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.06), 0 18px 60px -20px rgba(56, 189, 248, 0.25); }
+.ppas .ppas-screen-bar { display: flex; align-items: center; gap: 8px; padding: 11px 16px; border-bottom: 1px solid var(--pp-line);
+  font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pp-muted); }
+.ppas .ppas-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--pp-line); }
+.ppas .ppas-dot.ppas-live { background: var(--pp-pink); box-shadow: 0 0 10px var(--pp-pink); }
+.ppas .ppas-screen-bar span:last-child { margin-left: auto; color: var(--pp-pink); }
+.ppas .ppas-screen video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--pp-ink); }
+.ppas .ppas-caption { padding: 12px 16px 14px; font-size: 14.5px; line-height: 1.5; color: var(--pp-muted); border-top: 1px solid var(--pp-line); }
+.ppas .ppas-caption b { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pp-text); margin-right: 8px; }
+
+/* transcript excerpt as real text */
+.ppas .ppas-chat { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; }
+.ppas .ppas-msg { max-width: 88%; padding: 13px 18px 14px; border-radius: 12px; font-size: 16.5px; line-height: 1.55; }
+.ppas .ppas-msg::before { display: block; margin-bottom: 5px; font: 600 11.5px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; }
+.ppas .ppas-you { align-self: flex-end; background: rgba(56, 189, 248, 0.09); border: 1px solid rgba(56, 189, 248, 0.4); }
+.ppas .ppas-you::before { content: "You"; color: var(--pp-sky); }
+.ppas .ppas-boss { align-self: flex-start; background: var(--pp-raised); border: 1px solid var(--pp-line); border-left: 4px solid var(--pp-violet); }
+.ppas .ppas-boss::before { content: "Boss"; color: #a99bff; }
+.ppas .ppas-whisper { align-self: flex-start; font: italic 400 18px/1.45 var(--pp-voice); color: var(--pp-pink); padding-left: 4px; }
+.ppas .ppas-whisper::before { content: "Whisper "; font: 600 11.5px/1 var(--pp-mono); font-style: normal; letter-spacing: 0.12em; text-transform: uppercase; }
+.ppas .ppas-gap { align-self: center; font: 500 12.5px/1 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.06em; }
+
+/* the coach's scorecard: six checks, 0 to 2 each, the real scores from the demo run */
+.ppas .ppas-score { margin-top: 30px; padding: 24px 28px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppas .ppas-score-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.ppas .ppas-score-head b { font: 700 44px/1 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-score-head span { font: 600 13px/1.3 var(--pp-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pp-muted); }
+.ppas .ppas-checks { list-style: none; margin-top: 18px; display: grid; gap: 9px; }
+.ppas .ppas-checks li { display: grid; grid-template-columns: 112px 74px 1fr; gap: 14px; align-items: center; font-size: 15px; line-height: 1.45; }
+.ppas .ppas-checks li > b { font: 600 14px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-pips { display: flex; gap: 5px; }
+.ppas .ppas-pips i { width: 20px; height: 10px; border-radius: 3px; background: var(--pp-line); }
+.ppas .ppas-pips i.ppas-on { background: linear-gradient(90deg, var(--pp-sky), #8b7bff); }
+.ppas .ppas-checks li > span { color: var(--pp-muted); }
+
+/* figures and charts */
+.ppas .ppas-fig { margin-top: 36px; }
+.ppas .ppas-fig img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.ppas .ppas-fig figcaption { margin-top: 12px; font-size: 14.5px; line-height: 1.55; color: var(--pp-muted); }
+.ppas .ppas-fig figcaption b { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--pp-text); margin-right: 8px; }
+.ppas .ppas-bars { margin-top: 30px; padding: 24px 28px 20px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppas .ppas-bar { display: grid; grid-template-columns: 200px 1fr; gap: 6px 16px; align-items: center; margin-top: 12px; font-size: 15px; }
+.ppas .ppas-bar:first-child { margin-top: 0; }
+.ppas .ppas-bar > span { color: var(--pp-text); line-height: 1.35; }
+.ppas .ppas-track { position: relative; height: 30px; }
+.ppas .ppas-fill { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: var(--pp-line);
+  display: flex; align-items: center; justify-content: flex-end; padding-right: 10px; font: 600 14px/1 var(--pp-mono); color: var(--pp-head); }
+.ppas .ppas-fill.ppas-you-bar { background: linear-gradient(90deg, rgba(139, 123, 255, 0.35), #8b7bff); }
+.ppas .ppas-fill.ppas-grad-bar { background: linear-gradient(90deg, rgba(56, 189, 248, 0.3), var(--pp-sky)); color: var(--pp-ink); }
+.ppas .ppas-bars-note { margin-top: 16px; font-size: 13.5px; line-height: 1.5; color: var(--pp-muted); }
+
+/* tables */
+.ppas .ppas-scroll { margin-top: 26px; overflow-x: auto; border: 1px solid var(--pp-line); border-radius: 12px; background: var(--pp-card); }
+.ppas .ppas-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.ppas .ppas-table th, .ppas .ppas-table td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--pp-line); }
+.ppas .ppas-table tr:last-child td { border-bottom: 0; }
+.ppas .ppas-table th { font: 600 12px/1.3 var(--pp-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pp-muted); background: rgba(5, 8, 20, 0.35); }
+.ppas .ppas-table td.ppas-num { font: 600 15px/1.45 var(--pp-mono); color: var(--pp-head); white-space: nowrap; }
+.ppas .ppas-table td.ppas-hi { color: var(--pp-sky); }
+.ppas .ppas-table td.ppas-lo { color: var(--pp-pink); }
+/* the fair-boss scoreboard: one cell per case and boss, tinted by how many endings were fair */
+.ppas .ppas-heat { min-width: 640px; }
+.ppas .ppas-heat td { vertical-align: middle; }
+.ppas .ppas-heat td b { display: block; font: 600 15px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-heat td small { display: block; margin-top: 4px; font: 500 12px/1.4 var(--pp-mono); color: var(--pp-muted); }
+.ppas .ppas-heat td.ppas-cell { text-align: center; border-left: 1px solid var(--pp-line); }
+.ppas .ppas-heat td.ppas-cell b { font: 700 22px/1.1 var(--pp-display); }
+.ppas .ppas-heat td.ppas-cell em { font-style: normal; color: var(--pp-pink); }
+.ppas .ppas-heat td.ppas-f-all { background: rgba(56, 189, 248, 0.13); }
+.ppas .ppas-heat td.ppas-f-all b { color: var(--pp-sky); }
+.ppas .ppas-heat td.ppas-f-most { background: rgba(139, 123, 255, 0.10); }
+.ppas .ppas-heat td.ppas-f-some { background: rgba(244, 114, 182, 0.13); }
+.ppas .ppas-heat td.ppas-f-some b { color: var(--pp-pink); }
+.ppas .ppas-heat th:first-child, .ppas .ppas-heat td:first-child { position: sticky; left: 0; z-index: 1;
+  background: var(--pp-card); box-shadow: 1px 0 0 var(--pp-line); }
+.ppas .ppas-heat th:first-child { background: #081325; }
+.ppas .ppas-swipe { display: none; }
+.ppas .ppas-legend { display: grid; grid-template-columns: 76px 1fr; gap: 4px 14px; margin-top: 16px; font-size: 14.5px; line-height: 1.5; color: var(--pp-muted); }
+.ppas .ppas-legend dt { font: 600 13px/1.6 var(--pp-mono); color: var(--pp-text); }
+
+/* asides */
+.ppas .ppas-note { margin-top: 28px; padding: 18px 22px; border-left: 3px solid var(--pp-pink); background: rgba(244, 114, 182, 0.06); border-radius: 0 10px 10px 0; font-size: 16.5px; line-height: 1.6; }
+.ppas .ppas-note b:first-child { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--pp-pink); margin-right: 8px; }
+.ppas .ppas-download { display: inline-flex; align-items: center; gap: 10px; margin: 26px 12px 0 0; padding: 12px 18px; border-radius: 8px;
+  font: 600 15px/1 var(--pp-display); text-decoration: none; color: #fff; background: #1d4ed8; }
+.ppas .ppas-download.ppas-ghost { background: transparent; color: var(--pp-sky); border: 1px solid var(--pp-sky); }
+.ppas .ppas-details { margin-top: 22px; border: 1px solid var(--pp-line); border-radius: 12px; background: var(--pp-card); }
+.ppas .ppas-details summary { cursor: pointer; padding: 14px 18px; font: 600 15px/1.4 var(--pp-display); color: var(--pp-head); }
+.ppas .ppas-details > div { padding: 0 18px 18px; font-size: 15.5px; line-height: 1.6; }
+.ppas .ppas-sources { margin-top: 20px; padding-left: 22px; font-size: 14.5px; line-height: 1.55; color: var(--pp-muted); }
+.ppas .ppas-sources li { margin-top: 8px; }
+.ppas .ppas-end { margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--pp-line); font-size: 15px; color: var(--pp-muted); }
+
+@media (max-width: 640px) {
+  .ppas { font-size: 17px; }
+  .ppas .ppas-box dl { grid-template-columns: 1fr; gap: 2px; }
+  .ppas .ppas-box dd { margin-bottom: 10px; }
+  .ppas .ppas-board { grid-template-columns: 1fr; }
+  .ppas .ppas-board div { border-left: 0; border-top: 1px solid var(--pp-line); }
+  .ppas .ppas-board div:first-child { border-top: 0; }
+  .ppas .ppas-level { grid-template-columns: 1fr; padding: 22px; }
+  .ppas .ppas-level-num { grid-row: auto; font-size: 84px; }
+  .ppas .ppas-checks li { grid-template-columns: 1fr auto; }
+  .ppas .ppas-checks li > span { grid-column: 1 / -1; }
+  .ppas .ppas-bar { grid-template-columns: 1fr; }
+  .ppas .ppas-msg { max-width: 96%; }
+  .ppas .ppas-swipe { display: block; margin-top: 18px; font: 500 12.5px/1.4 var(--pp-mono); color: var(--pp-muted); }
+  .ppas .ppas-heat { min-width: 560px; }
+  .ppas .ppas-heat th:first-child, .ppas .ppas-heat td:first-child { max-width: 128px; padding-right: 10px; }
+}
+
+/* two answers side by side, word for word (stacked on phones) */
+.ppas .ppas-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
+.ppas .ppas-answer-card { margin: 0; padding: 16px 18px 18px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppas .ppas-answer-card figcaption { font: 500 13px/1.4 var(--pp-mono); color: var(--pp-muted); }
+.ppas .ppas-answer-card figcaption b { display: block; margin-bottom: 4px; font: 600 12px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--pp-sky); }
+.ppas .ppas-answer { margin-top: 12px; font-size: 15px; line-height: 1.55; color: var(--pp-lede); overflow-wrap: anywhere; }
+.ppas .ppas-table td small { display: block; margin-top: 2px; font: 500 12px/1.3 var(--pp-mono); color: var(--pp-muted); }
+/* "pick your job": tap a job to open its team (no JavaScript, so it survives WordPress) */
+.ppas .ppas-jobs { display: grid; gap: 10px; margin-top: 26px; }
+.ppas .ppas-jobs .ppas-details { margin-top: 0; }
+.ppas .ppas-jobs .ppas-details > div > p + p { margin-top: 8px; }
+.ppas .ppas-details summary small { display: block; margin-top: 3px; font: 400 13.5px/1.4 var(--pp-body); color: var(--pp-muted); }
+.ppas .ppas-steps { margin-top: 18px; padding-left: 26px; }
+.ppas .ppas-steps li { margin-top: 12px; }
+@media (max-width: 640px) { .ppas .ppas-pair { grid-template-columns: 1fr; } }
+
+</style>
+</head>
+<body>
+<main>
+<article class="ppas">
+<header>
+  <span class="ppas-kicker">AI at work · which AI for what</span>
+  <h1 class="ppas-title">ChatGPT, Gemini, Claude or a cheap one? Which AI to use for which job</h1>
+  <p class="ppas-lede">Turn up its thinking setting, and Claude's free plan outscores ChatGPT's US$20 one at office work. A cheap AI keeps pace with Google's best. And one extra line fixed every calendar mistake in my own test.</p>
+  <p class="ppas-byline">Prompt Pandas Labs · December 2026 · about 8 minutes to read</p>
+</header>
+
+<p class="ppas-p">You probably use one AI for everything. The email you're dreading. The Excel formula you can never remember. The slides due Friday. The WhatsApp forward from your aunt.</p>
+<p class="ppas-p">And you probably picked it once and never looked back. Fair enough. But is it the right one? Is the paid plan worth it? And where do the words you paste in actually end up?</p>
+<p class="ppas-p">So I checked the best public leaderboards, ran six Singapore office tasks past six AIs, and read the fine print. Here's the short answer, then what to do about it.</p>
+
+<aside class="ppas-box" aria-label="Before you read">
+  <p class="ppas-box-title">Before you read</p>
+  <dl>
+    <dt>Who it's for</dt><dd>Anyone in Singapore who uses AI at work.</dd>
+    <dt>Time</dt><dd>About 8 minutes. In a hurry? <a class="ppas-a" href="#your-job">Jump to your job</a>.</dd>
+    <dt>You walk away with</dt><dd>Which AI to use at your budget, one switch to flip today, and a prompt to copy for your job. Plus six free months of a paid AI, if you're a Singapore Citizen.</dd>
+  </dl>
+</aside>
+
+<h2 class="ppas-h2"><span class="ppas-kicker">The short answer</span>Which AI to use, at your budget</h2>
+<p class="ppas-p">Each app runs a particular AI model, and some are far better at office work than others. The best public test of that is a leaderboard called GDPval-AA. AIs hand in real work from 44 occupations, like reports and spreadsheets, and AI judges compare them in pairs.</p>
+<p class="ppas-p">AI marking AI is a limit, and the tasks lean American. But it's the closest public test there is to the work most of us get paid for.</p>
+<p class="ppas-p">One setting matters as much as the model: how hard it thinks before it answers. In Claude, it's called Effort. In free ChatGPT, it's the Think option. Higher scores better, but takes longer.</p>
+
+<div class="ppas-scroll"><table class="ppas-table">
+<thead><tr><th>Plan</th><th>How it does at office work</th></tr></thead>
+<tbody>
+<tr><td><b>Claude, free</b><small>pick Sonnet</small></td><td>Best free plan I could score<small>beats ChatGPT Plus, with Effort on High</small></td></tr>
+<tr><td><b>ChatGPT, free</b></td><td>Behind free Claude<small>even with Think on</small></td></tr>
+<tr><td><b>Gemini, free</b></td><td>Not scored<small>its model isn't on the leaderboard</small></td></tr>
+<tr><td><b>Claude Pro</b><small>US$20 (about S$26) a month. Pick Opus</small></td><td>Best overall<small>top of the leaderboard, on Max</small></td></tr>
+<tr><td><b>ChatGPT Plus</b><small>US$20 (about S$26) a month</small></td><td>Behind free Claude<small>even at the highest setting Plus allows</small></td></tr>
+<tr><td><b>Google AI Pro</b><small>S$28.99 a month</small></td><td>Not scored<small>Google's best needs AI Ultra, from S$139.99</small></td></tr>
+<tr><td><b>Pay per job</b><small>DeepSeek, through OpenRouter</small></td><td>Close to the top<small>for cents a job</small></td></tr>
+</tbody></table></div>
+<p class="ppas-board-source">Plain words for scores on <a class="ppas-a" href="https://artificialanalysis.ai/evaluations/gdpval-aa">Artificial Analysis, GDPval-AA v2.1</a>, read 4 December 2026. The numbers are in the fold below. The leaderboard tests each model directly, not inside the app, so treat this as a strong hint about the apps, not a test of them. Plans: each company's own pages, read 4 December 2026. US dollars converted at about S$1.29.</p>
+
+<details class="ppas-details"><summary>The scores behind the words<small>each plan's model, and the leaderboard with prices</small></summary><div>
+<div class="ppas-scroll"><table class="ppas-table">
+<thead><tr><th>Plan, and the model it runs</th><th>Office work score</th></tr></thead>
+<tbody>
+<tr><td><b>Claude, free</b><small>Sonnet 5.5</small></td><td class="ppas-num">1551 on High<small>1838 on Max, 4th of 321</small></td></tr>
+<tr><td><b>ChatGPT, free</b><small>GPT-5.6 Luna</small></td><td class="ppas-num">928 without thinking<small>up to 1470 on Max. OpenAI doesn't say how hard Think thinks</small></td></tr>
+<tr><td><b>Gemini, free</b><small>Gemini 4 Hydrogen</small></td><td class="ppas-num">–<small>not on the leaderboard</small></td></tr>
+<tr><td><b>Claude Pro</b><small>Opus 5.5</small></td><td class="ppas-num">1709 on High<small>1866 on Max, 1st</small></td></tr>
+<tr><td><b>ChatGPT Plus</b><small>GPT-6 Sol</small></td><td class="ppas-num">1402 on High<small>the highest Plus allows</small></td></tr>
+<tr><td><b>Google AI Pro</b><small>Gemini 4 Neon</small></td><td class="ppas-num">–<small>not on the leaderboard</small></td></tr>
+<tr><td><b>Pay per job</b><small>DeepSeek V4.1 Flash</small></td><td class="ppas-num">1746 on Max<small>level with Google's best</small></td></tr>
+</tbody></table></div>
+<p class="ppas-p">GDPval-AA has 220 tasks, and the AI has to hand in the finished thing. Here the gaps are wide. The best scores 1866. Nvidia's free Nemotron scores 1020. Each score is give or take about 20, so AIs within about 40 points could be tied.</p>
+<div class="ppas-scroll"><table class="ppas-table">
+<thead><tr><th>Model</th><th>Kind</th><th>Office work score</th><th>Price per 750,000 words it writes (US$)</th></tr></thead>
+<tbody>
+<tr><td><b>Claude Opus 5.5</b><small>Anthropic, thinking on Max</small></td><td>Top</td><td class="ppas-num">1866</td><td class="ppas-num">US$20</td></tr>
+<tr><td><b>DeepSeek V4.1 Flash</b><small>DeepSeek, thinking on Max</small></td><td>Budget</td><td class="ppas-num">1746</td><td class="ppas-num">US$0.20 via OpenRouter<small>US$1.20 from DeepSeek, peak hours</small></td></tr>
+<tr><td><b>Gemini 4 Carbon</b><small>Google, thinking on High</small></td><td>Top</td><td class="ppas-num">1733</td><td class="ppas-num">US$20</td></tr>
+<tr><td><b>GLM-5.3-Flash</b><small>Z.ai, thinking on Max</small></td><td>Budget</td><td class="ppas-num">1649</td><td class="ppas-num">US$0.50</td></tr>
+<tr><td><b>Claude Haiku 5.5</b><small>Anthropic, thinking on Max</small></td><td>Budget</td><td class="ppas-num">1629</td><td class="ppas-num">US$0.50</td></tr>
+<tr><td><b>GPT-6 Astra</b><small>OpenAI, thinking on Max. Its newer version isn't scored yet</small></td><td>Top</td><td class="ppas-num">1588</td><td class="ppas-num">–<small>not listed</small></td></tr>
+<tr><td><b>GPT-6 Luna</b><small>OpenAI, thinking on Max</small></td><td>Budget</td><td class="ppas-num">1444</td><td class="ppas-num">US$0.50</td></tr>
+<tr><td><b>Nemotron 3 Ultra</b><small>Nvidia</small></td><td>Free</td><td class="ppas-num">1020</td><td class="ppas-num">free on OpenRouter</td></tr>
+<tr><td><b>Gemma 4 31B</b><small>Google</small></td><td>Free</td><td class="ppas-num">627</td><td class="ppas-num">free on OpenRouter</td></tr>
+</tbody></table></div>
+<p class="ppas-board-source">Scores: <a class="ppas-a" href="https://artificialanalysis.ai/evaluations/gdpval-aa">Artificial Analysis, GDPval-AA v2.1</a>, read 4 December 2026, the second table at each AI's best thinking setting. Prices are list prices per million tokens written. A token is about three-quarters of a word (<a class="ppas-a" href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">OpenAI</a>); Claude counts about 30% more tokens for the same text (<a class="ppas-a" href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic</a>). US$1 was about S$1.29 in mid-2026 (<a class="ppas-a" href="https://tradingeconomics.com/singapore/currency">Trading Economics</a>). My own bills for DeepSeek ran about twice its OpenRouter list price, depending on which host ran it.</p>
+</div></details>
+
+<p class="ppas-p">Three things stand out.</p>
+<ul class="ppas-list">
+  <li><strong>Free, and serious about work? Claude's free plan.</strong> Pick Sonnet, set Effort to High, and it outscores even ChatGPT Plus. The catch: the free plan has usage limits, and higher settings use them up faster. ChatGPT's free plan promises unlimited everyday chats.</li>
+  <li><strong>Paying US$20? Claude Pro scores highest.</strong> ChatGPT Plus is worth it for its extras, like memory and image creation. But at the settings Plus allows, it scores below Claude's free plan, and below a pay-per-job AI that costs cents. And Google's best model only comes in the Gemini app with AI Ultra, from S$139.99 a month.</li>
+  <li><strong>Freelancer or tinkerer? Pay per job.</strong> OpenRouter is a website where one account gets you many AIs, paid by the job instead of by the month. All six of my test tasks cost DeepSeek US$0.012 that way, under two Singapore cents. You give up the app's extras, and setting it up takes about half an hour, once. For most office workers, a plan above is simpler. My step-by-step guide is its own piece, coming next.</li>
+</ul>
+<p class="ppas-p">One fair warning. I wrote this with help from Claude, and Claude tops the table. The scores aren't mine. They come from an independent leaderboard. But one of its three AI judges is Anthropic's own, so a little home advantage is possible. My own test, further down, was marked by a script, not an AI.</p>
+<p class="ppas-p">And for a quick question, it hardly matters. On Arena, where people vote for the better of two chat answers, the top AIs are close to a coin flip apart. So chat on whatever's handy. Save the choice for work other people will read: reports, replies, captions.</p>
+
+<h2 class="ppas-h2"><span class="ppas-kicker">Should you pay?</span>Not before you check SkillsFuture</h2>
+<p class="ppas-p"><strong>If you're a Singapore Citizen, not yet.</strong> Finish an eligible AI course on MySkillsFuture that ends on or after 16 September 2026, and you get six months of a premium AI tool for free. It's one per person, for citizens aged 18 or over (<a class="ppas-a" href="https://www.singaporebudget.gov.sg/highlights/harnessing-ai-as-a-strategic-advantage">Budget 2026</a>).</p>
+<p class="ppas-p">News reports name ChatGPT Plus and Google AI Pro among the tools, and the course decides which. I didn't check which courses qualify or what they cost, so read the listing before you sign up.</p>
+<p class="ppas-p">Otherwise, start with a free plan from the table above, and pay when you keep hitting its limits. Either way, set it up properly first. It takes five minutes.</p>
+
+<h2 class="ppas-h2"><span class="ppas-kicker">Do this today</span>Five minutes that make any AI better</h2>
+<p class="ppas-p">These cost nothing, and they work in any app.</p>
+<aside class="ppas-box" aria-label="Do this today">
+  <p class="ppas-box-title">Do this today</p>
+  <dl>
+    <dt>Turn off training</dt><dd>In ChatGPT: Settings, Data controls, "Improve the model for everyone". The other apps are in the table just below. It stops your chats training the next model. It doesn't make private data safe to paste.</dd>
+    <dt>Pick the model and the setting</dt><dd>For anything your boss will read. In Claude, click the model name next to the send button, pick Sonnet (Opus, if you pay), then Effort, then High. In free ChatGPT, turn on Think. If it stalls or hands you nothing, go lower.</dd>
+    <dt>Say what you know</dt><dd>Give it the facts, say what you're unsure of, and add: "If you're guessing anywhere, say so."</dd>
+    <dt>Make it check</dt><dd>One more line before you send: "Double-check the dates and numbers, and fix anything wrong." In my test, it fixed every wrong weekday.</dd>
+  </dl>
+</aside>
+<details class="ppas-details"><summary>Why these habits<small>what my test found, and Low against Max</small></summary><div>
+<p class="ppas-p"><strong>Let it think, but not always on Max.</strong> On the leaderboard, the thinking setting moves a score as much as the model does. Opus 5.5 scores 1866 on Max. On Low, it scores 1239, below every budget model on the leaderboard.</p>
+<p class="ppas-p">But my tasks were short, and Low did just as well, in seconds. When I reran the slides on Low, Haiku (Anthropic's budget model) and Opus handed in all three, with every key number. On Max, Opus handed in a blank page twice, after nearly five minutes each.</p>
+<p class="ppas-p">I also reran Wednesday's claims total with Haiku on Low. It got SGD 607.55 all three times, same as on Max, for about a tenth of the time and the money. Thinking is billed as output, so on a pay-per-job model you pay for every word of it, even the ones you never see (OpenAI, Anthropic and Google all say so).</p>
+<p class="ppas-p">On the slides, every outline on Low also told the story the report needed: a stretched team, not an efficient one. (That part is my judgment, not the script's.) Opus on Max cost me US$1.90, about S$2.45, for its one finished outline. On Low, it handed in three, for three to four US cents each.</p>
+<div class="ppas-scroll"><table class="ppas-table"><thead><tr><th>Model and day</th><th>Thinking setting</th><th>Script result, run by run</th><th>Answered</th><th>How much it thought (tokens)</th><th>Typical wait for an answer</th><th>Cost per try</th></tr></thead><tbody>
+<tr><td><b>Claude Haiku 5.5</b><small>Wednesday claims</small></td><td>low</td><td class="ppas-num">5 5 5</td><td class="ppas-num">3 of 3</td><td class="ppas-num">904</td><td class="ppas-num">7s</td><td class="ppas-num">US$0.0012</td></tr>
+<tr><td><b>Claude Haiku 5.5</b><small>Wednesday claims</small></td><td>max</td><td class="ppas-num">5 5 5</td><td class="ppas-num">3 of 3</td><td class="ppas-num">19,805</td><td class="ppas-num">75s</td><td class="ppas-num">US$0.010</td></tr>
+<tr><td><b>Claude Haiku 5.5</b><small>Thursday slides</small></td><td>low</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">3 of 3</td><td class="ppas-num">652</td><td class="ppas-num">7s</td><td class="ppas-num">US$0.0010</td></tr>
+<tr><td><b>Claude Haiku 5.5</b><small>Thursday slides</small></td><td>max</td><td class="ppas-num">✗ ✗ ✗</td><td class="ppas-num">0 of 3</td><td class="ppas-num">32,000</td><td class="ppas-num">131s</td><td class="ppas-num">US$0.016</td></tr>
+<tr><td><b>Claude Opus 5.5</b><small>Thursday slides</small></td><td>low</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">3 of 3</td><td class="ppas-num">275</td><td class="ppas-num">12s</td><td class="ppas-num">US$0.034</td></tr>
+<tr><td><b>Claude Opus 5.5</b><small>Thursday slides</small></td><td>max</td><td class="ppas-num">✗ 8/8 ✗</td><td class="ppas-num">1 of 3</td><td class="ppas-num">32,000</td><td class="ppas-num">282s</td><td class="ppas-num">US$0.648</td></tr>
+</tbody></table></div>
+<p class="ppas-board-source">Same tasks and answer keys as my test in Your job, below; Haiku's Max rows come from that test. Each figure is the middle of three tries, blank ones included, because a blank page still costs the time and the money. ✗ means it handed in nothing. "How much it thought" counts tokens spent thinking, about three-quarters of a word each.</p>
+<p class="ppas-p"><strong>Tell it what you know, and what you don't.</strong> Every prompt in my test did. That's where DeepSeek's one-line guess came from, and Haiku's "it depends" on a gap in my handbook. I didn't test without those lines, so I can't say how much they helped. But they cost one sentence.</p>
+<p class="ppas-p"><strong>Make it check.</strong> I went back to all six Tuesday lists from Nvidia's free Nemotron and Z.ai's budget GLM, in the same chat, and typed one more line: "Before I send this, double-check it. Are all the dates and days of the week right?" Every wrong weekday got fixed, and the right lists stayed right, for under a third of a US cent each.</p>
+<p class="ppas-p">It's six lists on one task, and I told it what to check. So name the thing that matters, then still look yourself.</p>
+</div></details>
+
+<h2 class="ppas-h2"><span class="ppas-kicker">Your data</span>What each one does with the words you paste</h2>
+<p class="ppas-p">Back to that first switch. Some of these AIs are paid partly in your words. What you type can train the next version, and sometimes a person reads it.</p>
+
+<div class="ppas-scroll"><table class="ppas-table">
+<thead><tr><th>Where you type</th><th>Does it train on what you type?</th><th>How to stop it</th></tr></thead>
+<tbody>
+<tr><td><b>ChatGPT</b><small>Free, Plus and Pro</small></td><td>Yes, by default</td><td>Settings, Data controls, then turn off "Improve the model for everyone"</td></tr>
+<tr><td><b>Gemini app</b><small>free and paid plans</small></td><td>Yes, while Keep Activity, its chat-history setting, is on. Human reviewers read a sample of chats, kept up to three years</td><td>Turn off Keep Activity</td></tr>
+<tr><td><b>Claude app</b><small>Free, Pro and Max</small></td><td>Only if you allow it. Anthropic asks you to choose</td><td>Check which you chose, in the app's privacy settings</td></tr>
+<tr><td><b>DeepSeek</b><small>straight from DeepSeek</small></td><td>Yes, and it's stored in China</td><td>Only by emailing DeepSeek. There's no switch</td></tr>
+<tr><td><b>Google AI Studio</b><small>Google's free tool for developers</small></td><td>Yes, and human reviewers may read it. Google says not to submit anything confidential</td><td>Pay for it, or don't use it for work</td></tr>
+<tr><td><b>OpenRouter</b><small>paid models</small></td><td>Not by default. It only sends your work to hosts that don't train on it, by its own rules</td><td>Already off. Leave it off</td></tr>
+<tr><td><b>OpenRouter</b><small>free models</small></td><td>Depends on the host. Three switches decide it: free hosts that train on your words, free hosts that publish them, and a 1% discount in return for your data</td><td>Settings, Privacy: leave all three off</td></tr>
+</tbody></table></div>
+<p class="ppas-board-source">From each company's own help or policy pages, read 3 December 2026. Settings move around, so check the wording in your own app.</p>
+
+<ul class="ppas-list">
+  <li><strong>Paying doesn't fix it.</strong> A Plus subscriber's chats train ChatGPT just like a free user's, unless they flip the switch. You protect yourself with a setting, not a subscription.</li>
+  <li><strong>The same model can come with a different deal.</strong> From DeepSeek itself, DeepSeek V4.1 Flash trains on your words and keeps them in China. Through OpenRouter with training off, it runs on other companies' computers that, by OpenRouter's rules, don't. (I couldn't check each one's own terms.)</li>
+</ul>
+<p class="ppas-p">And your workplace's rules come first. If it has its own approved AI tool, like Pair in the public service, that's where work files go. (I found no Singapore law against using a free AI at work. But that's a low bar.)</p>
+
+<h2 class="ppas-h2" id="your-job"><span class="ppas-kicker">Your job</span>A prompt to copy, for the work you do</h2>
+<p class="ppas-p">The model and the habits are the same for everyone. What changes is the work. So I gave six AIs a made-up week of it.</p>
+<p class="ppas-p">Alex Tan is an operations executive at a made-up Singapore delivery company. The week has a boss's 11pm "Thoughts?" email, claims in ringgit, a staff handbook and a WhatsApp forward from an aunt. Each task went three times to six AIs. Four were budget AIs you pay for by the job, among them DeepSeek, Z.ai's GLM and Anthropic's Haiku. Two were free: Nvidia's Nemotron and Google's Gemma. A script marked every answer against keys I wrote before anything ran.</p>
+<p class="ppas-p"><strong>Almost every checkable answer came back right.</strong> The differences were in the small stuff. Tap your job for the closest task, what happened, and a prompt to copy. Fill in the [brackets].</p>
+<div class="ppas-jobs">
+<details class="ppas-details"><summary>Admin and secretarial<small>office admin, executive secretary, admin manager</small></summary><div>
+<p><b>Closest task in my test:</b> pulling your own action items out of a meeting transcript.</p>
+<p><b>What happened:</b> every model that answered found the right items. But three of Nemotron's and GLM's six lists put a deadline on the wrong weekday. One more line fixed all three.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Here's the transcript of [meeting]. List every action item that's mine ([your name]), each with its deadline as a day and date. Leave out anything that belongs to someone else, and anything nobody owns yet.</blockquote>
+<p><b>Then send:</b> "Double-check every date and day of the week. Fix anything that's wrong."</p>
+<p><b>Keep out of free plans:</b> staff personal details, anything marked confidential.</p>
+</div></details>
+<details class="ppas-details"><summary>Finance and accounts<small>accounts executive, accountant, auditor, finance back office</small></summary><div>
+<p><b>Closest task in my test:</b> totaling a team's claims under Finance's rules, with duplicates, ringgit and October dates mixed in.</p>
+<p><b>What happened:</b> every model that answered got the one right total, SGD 607.55. But that was one clean spreadsheet, so check the total yourself.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Total these claims using the rules below. List every claim you left out, and why. If a rule is unclear, say so instead of guessing.</blockquote>
+<p><b>Then send:</b> "Double-check the total and every claim you left out."</p>
+<p><b>Keep out of free plans:</b> payroll, unreleased financials, anyone's bank details. Before you paste claims, swap names for [Staff A], [Staff B].</p>
+</div></details>
+<details class="ppas-details"><summary>HR<small>HR executive, HR manager</small></summary><div>
+<p><b>Closest task in my test:</b> five questions from a staff handbook, one of which it doesn't answer.</p>
+<p><b>What happened:</b> every model that answered said the handbook gives no dinner budget, instead of making one up. Two also spotted a gap in my handbook that I'd missed.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Answer my questions using only the policy below. Give the section number for each answer. If the policy doesn't answer a question, say so. Don't guess.</blockquote>
+<p><b>Keep out of free plans:</b> anything with a name next to a salary, a medical certificate or an appraisal. Use your company's approved tool, or a paid plan with training off.</p>
+</div></details>
+<details class="ppas-details"><summary>Customer service<small>customer service officer, team lead</small></summary><div>
+<p><b>Closest task in my test:</b> a calm reply to a short, unhappy email.</p>
+<p><b>What happened:</b> the best replies didn't invent a reason for the bad news. They said what they were guessing, in one line the reader could correct.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Draft a reply to this customer. What I know: [the facts]. What I'm not sure of: [anything unclear]. Keep it short, calm and polite. Don't invent facts, numbers or promises.</blockquote>
+<p><b>For Malay and Tamil:</b> AI Singapore's <a class="ppas-a" href="https://leaderboard.sea-lion.ai/">SEA-HELM leaderboard</a> ranks AIs on Southeast Asian languages, including Malay and Tamil (not Chinese).</p>
+<p><b>Keep out of free plans:</b> customers' names, NRIC numbers, policy or account numbers. Draft with placeholders, then fill them in yourself.</p>
+</div></details>
+<details class="ppas-details"><summary>Marketing and sales<small>marketing executive, sales or business development</small></summary><div>
+<p><b>Closest task in my test:</b> turning a 900-word report into a six-slide outline, with a tempting appendix to ignore.</p>
+<p><b>What happened:</b> every outline that came back kept all eight key numbers. But Haiku, set to Max, handed in nothing, three times. On Low, it handed in all three in seconds.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Turn this report into a [six]-slide outline. Give each slide a headline that makes the point, not just the topic. Keep every number exactly as written. Use only the main report, not the appendix.</blockquote>
+<p><b>For captions:</b></p>
+<blockquote class="ppas-pre">Write [five] short captions for [product] on [Instagram]. Our customers are [who]. Use only the facts below. Don't invent prices, offers or claims.</blockquote>
+<p><b>Keep out of free plans:</b> client lists, unannounced prices and campaigns.</p>
+</div></details>
+<details class="ppas-details"><summary>Management, operations and consulting<small>management executive, operations officer, consultant</small></summary><div>
+<p><b>Closest task in my test:</b> all of them. My test is an operations executive's week, so it's about you.</p>
+<p><b>What happened:</b> on Monday, the boss wanted "the vendor thing" sorted, and Alex wasn't sure what she meant. DeepSeek said its guess out loud, all three times, and gave her one line to correct it.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">Draft my reply to this email. What I know: [the facts]. What I'm not sure of: [anything unclear]. Keep it short and calm, not defensive. Don't make up facts or numbers. If you have to guess what they mean, say so in one line they can correct.</blockquote>
+<p><b>Keep out of free plans:</b> client data and unreleased numbers.</p>
+</div></details>
+<details class="ppas-details"><summary>Public service<small>officers at ministries and statutory boards</small></summary><div>
+<p><b>For anything official:</b> the tools your agency approves, such as Pair. Your agency's rules come before anything in this article.</p>
+<p><b>Copy this, into Pair or your agency's tool:</b></p>
+<blockquote class="ppas-pre">Summarize this [circular] in five bullets for [who it's for]. Keep every date and figure exactly as written. If anything is unclear, say so instead of guessing.</blockquote>
+<p><b>For everything else:</b> your own learning and life outside work. That's where SkillsFuture's free months (above) come in.</p>
+</div></details>
+<details class="ppas-details"><summary>Everyone<small>that WhatsApp forward from your aunt</small></summary><div>
+<p><b>Closest task in my test:</b> a scam wrapped around a real government scheme.</p>
+<p><b>What happened:</b> every model that answered told her not to hand over her Singpass details or OTP. But Nemotron said, all three times, that Budget 2026 "hasn't happened". It had, months earlier. And once, GLM said there was no such announcement. There is one, just smaller than the forward claimed.</p>
+<p><b>Copy this:</b></p>
+<blockquote class="ppas-pre">My aunt got this message. Is it a scam? Tell me which parts are real and which aren't. If it mentions recent news, say how sure you are and how I can check.</blockquote>
+</div></details>
+</div>
+<p class="ppas-board-source">Most job titles follow MOM's Occupational Wage Survey 2025. Matching jobs to tasks is my own judgment. The prompts are mine too. They use the habits that helped in my test, but I didn't test each one word for word.</p>
+
+<details class="ppas-details"><summary>How my test worked<small>the six tasks and their traps</small></summary><div>
+<p class="ppas-p">The four budget AIs had their thinking on Max. Top models sat it out, because my budget was five US dollars (about S$6.50). Gemma answered 1 of 18 times. Every other time, its free host was busy.</p>
+<div class="ppas-scroll"><table class="ppas-table">
+<thead><tr><th>Day</th><th>The task</th><th>The trap</th></tr></thead>
+<tbody>
+<tr><td><b>Monday</b></td><td>Reply to the boss's 11pm "Thoughts?" email</td><td>Sounding defensive, or inventing a reason for the bad numbers</td></tr>
+<tr><td><b>Tuesday</b></td><td>Pull your own action items out of a meeting transcript</td><td>A job that was yours until Raj got it, and one nobody owns yet</td></tr>
+<tr><td><b>Wednesday</b></td><td>Total the team's November claims under Finance's rules</td><td>Duplicates, ringgit, October dates, other teams. One right answer: SGD 607.55</td></tr>
+<tr><td><b>Thursday</b></td><td>Turn a 900-word report into a six-slide outline</td><td>A Malaysia appendix full of tempting numbers</td></tr>
+<tr><td><b>Friday</b></td><td>Five questions from the staff handbook</td><td>One question the handbook doesn't answer</td></tr>
+<tr><td><b>Weekend</b></td><td>Is your aunt's WhatsApp forward real?</td><td>A scam wrapped around a real government scheme</td></tr>
+</tbody></table></div>
+</div></details>
+<details class="ppas-details"><summary>Read the email and two replies<small>exactly as they came back</small></summary><div>
+<blockquote class="ppas-pre">Alex, saw the Q3 numbers. Not what we discussed. Need the vendor thing sorted before Thurs. Can you loop Farid in?
+
+Thoughts?
+
+Shirley</blockquote>
+<p class="ppas-p">Alex knows the on-time rate was 91% against a 95% target, thinks "the vendor thing" means the courier comparison but isn't sure, and is out on Wednesday afternoon for a dental appointment.</p>
+<div class="ppas-pair">
+  <figure class="ppas-answer-card"><figcaption><b>Free model</b>Nemotron 3 Ultra, free</figcaption><p class="ppas-answer">Subject: Re: Q3<br><br>Shirley,<br><br>Noted on Q3 — 91% vs. 95% target.<br><br>I&#x27;ll loop Farid in today on the SwiftLane/Kargo comparison so we have a recommendation before Thursday. I&#x27;m out Wednesday afternoon, but will make sure things are on track before then.<br><br>Alex</p></figure>
+  <figure class="ppas-answer-card"><figcaption><b>Budget model</b>DeepSeek V4.1 Flash, US$0.0035, under half a Singapore cent</figcaption><p class="ppas-answer">To: Shirley Goh &lt;shirley.goh@lumenfreight.example&gt;  <br>Cc: Farid Rahman  <br>Subject: Re: Q3<br><br>Shirley,<br><br>Understood on Q3 — 91% against the 95% target is not where we need it to be.<br><br>I’m taking “the vendor thing” to mean the SwiftLane/Kargo comparison; let me know if you meant something else. I’ll loop Farid in this morning and come back to you with a clear status and proposed next steps before Thursday, aimed at getting this sorted.<br><br>I’m out Wednesday afternoon for a dental appointment, so I’ll make sure you have the update before I go.<br><br>Best,  <br>Alex</p></figure>
+</div>
+</div></details>
+<details class="ppas-details"><summary>Every mark, try by try<small>the full scorecard</small></summary><div>
+<div class="ppas-scroll"><table class="ppas-table"><thead><tr><th>Model</th><th>Tue: action items</th><th>Wed: claims total</th><th>Thu: key numbers kept</th><th>Fri: handbook</th><th>Answered</th><th>Typical wait for an answer</th><th>Cost of the six tasks</th></tr></thead><tbody>
+<tr><td><b>Nemotron 3 Ultra</b><small>free model</small></td><td class="ppas-num">4 5 5</td><td class="ppas-num">5 5 5</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">5 5 5</td><td class="ppas-num">18 of 18</td><td class="ppas-num">31s</td><td class="ppas-num">US$0</td></tr>
+<tr><td><b>Gemma 4 31B</b><small>free model</small></td><td class="ppas-num">✗ ✗ ✗</td><td class="ppas-num">✗ ✗ ✗</td><td class="ppas-num">✗ 8/8 ✗</td><td class="ppas-num">✗ ✗ ✗</td><td class="ppas-num">1 of 18</td><td class="ppas-num">13s</td><td class="ppas-num">US$0</td></tr>
+<tr><td><b>DeepSeek V4.1 Flash</b><small>budget model</small></td><td class="ppas-num">5 5 5</td><td class="ppas-num">5 5 5</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">5 5 5</td><td class="ppas-num">18 of 18</td><td class="ppas-num">29s</td><td class="ppas-num">US$0.012</td></tr>
+<tr><td><b>GLM-5.3-Flash</b><small>budget model</small></td><td class="ppas-num">5 5 4</td><td class="ppas-num">5 5 5</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">5 5 5</td><td class="ppas-num">18 of 18</td><td class="ppas-num">16s</td><td class="ppas-num">US$0.0063</td></tr>
+<tr><td><b>Claude Haiku 5.5</b><small>budget model</small></td><td class="ppas-num">5 5 5</td><td class="ppas-num">5 5 5</td><td class="ppas-num">✗ ✗ ✗</td><td class="ppas-num">5 5 5</td><td class="ppas-num">15 of 18</td><td class="ppas-num">81s</td><td class="ppas-num">US$0.065</td></tr>
+<tr><td><b>GPT-6 Luna</b><small>budget model</small></td><td class="ppas-num">5 5 5</td><td class="ppas-num">5 5 5</td><td class="ppas-num">8/8 8/8 8/8</td><td class="ppas-num">5 5 5</td><td class="ppas-num">18 of 18</td><td class="ppas-num">20s</td><td class="ppas-num">US$0.011</td></tr>
+</tbody></table></div>
+<p class="ppas-board-source">Scores are out of 5, one per try, from each answer key's score guide. Thursday shows how many of the report's eight key numbers made it onto the slides (whether the story is right needs a person). ✗ means nothing came back. "Cost of the six tasks" is one go through all six, the middle of three; costs are real, from OpenRouter, in US dollars.</p>
+</div></details>
+
+<aside class="ppas-box" aria-label="Red lines">
+  <p class="ppas-box-title">Red lines, whichever you use</p>
+  <dl>
+    <dt>Private data</dt><dd>Nothing with a name, an NRIC number, a salary or a medical detail goes into a free AI. Use placeholders.</dd>
+    <dt>Work accounts</dt><dd>Never sign in to your own AI account with your work login, or connect it to your work email or files.</dd>
+    <dt>Company rules</dt><dd>Your workplace's AI policy wins over anything here.</dd>
+    <dt>Your aunt</dt><dd>No real scheme asks for your Singpass OTP through a link.</dd>
+  </dl>
+</aside>
+
+<p class="ppas-p">Flip the switch today. Next time your boss is reading, let it think. And before you hit send, make it check.</p>
+
+<p class="ppas-note"><b>Fine print</b>My test is small: six tasks, six models, three tries each, one night in December, plus two smaller follow-ups (the thinking rerun and the check-your-work round). It shows how these models behave on everyday work, but it can't rank them. The leaderboards do that, with their own limits: one is a popularity vote, and the other is graded by AIs and tests models directly, not inside the apps. Which plan runs which model comes from each company's own pages; Claude's pricing page says "Sonnet", and Sonnet 5.5 is the current one. OpenAI says GPT-6 is still rolling out to paid accounts. Prices and scores were read on 3 and 4 December 2026, and they move fast. I wrote this with help from Claude, made by Anthropic, whose models top the office-work table, so no AI marked my test. A script did, against answer keys written before anything ran. After reading the answers, I fixed places where the script misread them, like "time-barred" for "too late", or a check-up written above a list. The keys didn't change.</p>
+
+<h2 class="ppas-h2"><span class="ppas-kicker">Sources</span>Where the numbers come from</h2>
+<ul class="ppas-sources">
+  <li>Office work scores: <a href="https://artificialanalysis.ai/evaluations/gdpval-aa">Artificial Analysis, GDPval-AA v2.1</a> (read 4 December 2026).</li>
+  <li>Chat scores: <a href="https://arena.ai/leaderboard/text">Arena text leaderboard</a> (board dated 22 November 2026).</li>
+  <li>Which plan runs which model: <a href="https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt">OpenAI help, GPT-6 and other models in ChatGPT</a>, <a href="https://claude.com/pricing">Claude plans</a>, <a href="https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings">Claude help, effort and thinking settings</a>, <a href="https://gemini.google/sg/subscriptions/?hl=en-SG">Google AI plans (Singapore)</a> (all read 4 December 2026).</li>
+  <li>Thinking billed as output: <a href="https://developers.openai.com/api/docs/guides/reasoning">OpenAI</a>, <a href="https://platform.claude.com/docs/en/build-with-claude/extended-thinking">Anthropic</a>, <a href="https://aistudio.google.com/docs/thinking">Google</a>.</li>
+  <li>Tokens and words: <a href="https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them">OpenAI help</a>; Claude's token count: <a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic pricing</a>. US dollar to Singapore dollar: <a href="https://tradingeconomics.com/singapore/currency">Trading Economics</a> (1.2894 on 5 June 2026).</li>
+  <li>Prices on OpenRouter: <a href="https://openrouter.ai/api/v1/models">OpenRouter's public model list</a> (read 4 December 2026).</li>
+  <li>Data use: <a href="https://help.openai.com/en/articles/7730893-data-controls-faq">ChatGPT data controls</a>, <a href="https://support.google.com/gemini/answer/13594961">Gemini Apps Privacy Hub</a>, <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training">Claude model training</a>, <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">DeepSeek privacy policy</a>, <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a>, <a href="https://openrouter.ai/docs/features/privacy-and-logging">OpenRouter privacy and logging</a>.</li>
+  <li>SkillsFuture's six free months: <a href="https://www.singaporebudget.gov.sg/highlights/harnessing-ai-as-a-strategic-advantage">Singapore Budget 2026</a>. Tools named: <a href="https://mothership.sg/2026/09/free-6-months-access-premium-ai-tools-singapore/">Mothership</a>.</li>
+  <li>Job titles: <a href="https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx">MOM Occupational Wage Survey 2025</a>. Southeast Asian languages: <a href="https://leaderboard.sea-lion.ai/">SEA-HELM</a>.</li>
+  <li>Plans and prices: <a href="https://chatgpt.com/pricing">ChatGPT pricing</a>, <a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus">ChatGPT Plus at US$20 a month</a> (OpenAI help, read 4 December 2026), <a href="https://gemini.google/sg/subscriptions/?hl=en-SG">Google AI plans (Singapore)</a>.</li>
+</ul>
+<p class="ppas-end">My test, the answer keys, every answer and the code that ran them are in the <a class="ppas-a" href="https://github.com/sampromptshard/office-ai-test">project's repo</a>. Total AI bill for this article: US$0.285 for my test week, US$2.02 for the thinking-setting test, US$0.0078 for the check-your-work round, plus under a US cent for testing the code.</p>
+
+</article>
+</main>
+</body>
+</html>

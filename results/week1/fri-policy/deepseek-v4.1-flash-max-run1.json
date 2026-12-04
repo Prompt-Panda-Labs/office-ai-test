@@ -1,0 +1,23 @@
+{
+  "day": "fri-policy",
+  "candidate": "deepseek-v4.1-flash-max",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "effort": "max",
+  "run": 1,
+  "max_tokens": 32000,
+  "started_utc": "2026-12-03T16:31:08+00:00",
+  "http_status": 200,
+  "latency_s": 24.25,
+  "answer": "1. **16 days of annual leave in 2027.**  \n   On 1 January 2027 you will have completed 3 years of service, so the “2 to 3” completed-years band applies. **Section 3.1.**\n\n2. **You can carry 5 days into 2027; they must be used by 31 March 2027.**  \n   The remaining 2 unused days lapse on 31 December 2026 because the carry-forward cap is 5 days. **Section 3.2.**\n\n3. **No, you cannot work from home on Monday 30 November 2026.**  \n   Peak season runs 1 November to 31 January, and Operations and Warehouse staff must be on site every Monday during peak season. **Section 4.2** (with 4.1).\n\n4. **You can still claim only S$10 for Thursday 19 November 2026.**  \n   Both 15 September and 19 November involved working past 8:30pm on a weekday, but claims must be made within 60 days. By 27 November, the 15 September claim is beyond 60 days; the 19 November claim is still within time. **Section 5.2.**\n\n5. **The handbook extract does not state a per-person budget for the year-end dinner.**  \n   It only says HR announces the date, venue and arrangements. The S$30 per person is for team bonding, not the year-end dinner. **Section 6.1; see also 6.2 for contrast.**",
+  "finish_reason": "stop",
+  "truncated": false,
+  "provider": "Pareto Inference",
+  "generation_id": "gen-1796315469-XeWQ90nETWcJtHsPShy6",
+  "usage": {
+    "prompt_tokens": 994,
+    "completion_tokens": 3332,
+    "reasoning_tokens": 3007
+  },
+  "cost_usd": 0.00107415,
+  "error": null
+}
