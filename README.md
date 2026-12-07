@@ -1,6 +1,6 @@
 # Office AI test
 
-**Read the article:** https://sampromptshard.github.io/office-ai-test/ (its page is in `docs/`).
+**Read the article:** https://prompt-panda-labs.github.io/office-ai-test/ (its page is in `docs/`).
 
 Companion code for the Prompt Pandas article "ChatGPT, Gemini, Claude or a cheap one? Which AI to use for which
 job".
